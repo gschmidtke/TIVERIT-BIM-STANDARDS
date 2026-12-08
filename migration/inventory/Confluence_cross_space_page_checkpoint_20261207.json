@@ -12,7 +12,7 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 125,
+    "additional_text_reference_ids": 126,
     "any_reference_ids": 133
   },
   "retrieval_batches": {
@@ -1790,7 +1790,12 @@
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "migration/review/Workflow_reference_reconciliation.md",
         "workflows/W1/TIVERIT-BIM-WF-W1-1-PROJECT-MODEL-SETUP-001.json",
-        "workflows/W1/TIVERIT-BIM-WF-W1-2-CDE-PROJECT-SETUP-001.json"
+        "workflows/W1/TIVERIT-BIM-WF-W1-2-CDE-PROJECT-SETUP-001.json",
+        "workflows/W5/TIVERIT-BIM-WF-W5-1-MODEL-COORDINATION-001.json",
+        "workflows/W5/TIVERIT-BIM-WF-W5-2-ISSUE-TRACKING-001.json",
+        "workflows/W7/TIVERIT-BIM-WF-W7-2-QAQC-VALIDATION-001.json",
+        "workflows/W8/TIVERIT-BIM-WF-W8-1-IFC-EXCHANGE-EXPORT-001.json",
+        "workflows/W8/TIVERIT-BIM-WF-W8-2-PROJECT-CLOSEOUT-001.json"
       ]
     },
     {
@@ -1867,7 +1872,10 @@
         "migration/inventory/Revit_adjacent_interoperability_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/W6/TIVERIT-BIM-WF-W6.3-INVENTOR-REVIT-EXPORT-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3491,7 +3499,13 @@
       "workflows/TIVERIT-S3-ACC-ONBOARDING-001.json",
       "workflows/TIVERIT-SP-REGISTRY-001.json",
       "workflows/W1/TIVERIT-BIM-WF-W1-1-PROJECT-MODEL-SETUP-001.json",
-      "workflows/W1/TIVERIT-BIM-WF-W1-2-CDE-PROJECT-SETUP-001.json"
+      "workflows/W1/TIVERIT-BIM-WF-W1-2-CDE-PROJECT-SETUP-001.json",
+      "workflows/W5/TIVERIT-BIM-WF-W5-1-MODEL-COORDINATION-001.json",
+      "workflows/W5/TIVERIT-BIM-WF-W5-2-ISSUE-TRACKING-001.json",
+      "workflows/W6/TIVERIT-BIM-WF-W6.3-INVENTOR-REVIT-EXPORT-001.json",
+      "workflows/W7/TIVERIT-BIM-WF-W7-2-QAQC-VALIDATION-001.json",
+      "workflows/W8/TIVERIT-BIM-WF-W8-1-IFC-EXCHANGE-EXPORT-001.json",
+      "workflows/W8/TIVERIT-BIM-WF-W8-2-PROJECT-CLOSEOUT-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
