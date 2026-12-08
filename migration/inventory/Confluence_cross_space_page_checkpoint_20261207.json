@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 88,
-    "any_reference_ids": 100
+    "additional_text_reference_ids": 90,
+    "any_reference_ids": 102
   },
   "retrieval_batches": {
     "BST": [
@@ -225,7 +225,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
-        "migration/review/S1_S9_gap_reconciliation.json"
+        "migration/review/S1_S9_gap_reconciliation.json",
+        "migration/review/S9_tool_authority_source_candidates.json"
       ]
     },
     {
@@ -716,7 +717,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S1_S9_curator_migration_proposal.md"
+        "migration/review/S1_S9_curator_migration_proposal.md",
+        "migration/review/S9_tool_authority_source_candidates.json"
       ]
     },
     {
@@ -777,7 +779,9 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S8_classification_object_reconciliation.md"
+        "migration/review/S8_classification_object_reconciliation.md",
+        "migration/review/S8_migration_review.md",
+        "migration/review/S8_shared_parameters_crosscheck.json"
       ]
     },
     {
@@ -909,7 +913,9 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
-        "migration/review/S8_classification_object_reconciliation.md"
+        "migration/review/S8_classification_object_reconciliation.md",
+        "migration/review/S8_migration_review.md",
+        "migration/review/S8_shared_parameters_crosscheck.json"
       ]
     },
     {
@@ -1132,7 +1138,11 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Shared_Parameters_migration_review.md",
+        "migration/review/Shared_Parameters_role_crosscheck.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1142,7 +1152,9 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "migration/review/Shared_Parameters_migration_review.md",
+        "migration/review/Shared_Parameters_role_crosscheck.json"
       ]
     },
     {
@@ -1170,7 +1182,9 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
-        "migration/review/Revit_Appendix_E_extraction_review.md"
+        "migration/review/Revit_Appendix_E_extraction_review.md",
+        "migration/review/S8_shared_parameters_crosscheck.json",
+        "migration/review/Shared_Parameters_role_crosscheck.json"
       ]
     },
     {
@@ -1213,7 +1227,8 @@
       "additional_evidence_paths": [
         "curation/S8-ASSET-AND-REVIT-NAMING-CLOSURE-001.md",
         "migration/review/S2_S8_crosscheck.json",
-        "migration/review/S7_S2_S8_crosscheck.json"
+        "migration/review/S7_S2_S8_crosscheck.json",
+        "migration/review/S8_shared_parameters_crosscheck.json"
       ]
     },
     {
@@ -1312,7 +1327,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S8_classification_object_reconciliation.md"
+        "migration/review/S8_classification_object_reconciliation.md",
+        "migration/review/S8_shared_parameters_crosscheck.json"
       ]
     },
     {
@@ -1504,7 +1520,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "migration/review/S8_shared_parameters_crosscheck.json"
       ]
     },
     {
@@ -1527,7 +1544,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
-        "migration/review/S1_S9_gap_reconciliation.json"
+        "migration/review/S1_S9_gap_reconciliation.json",
+        "migration/review/S9_tool_authority_source_candidates.json"
       ]
     },
     {
@@ -1679,7 +1697,8 @@
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "migration/review/Workflow_reference_reconciliation.md"
       ]
     },
     {
@@ -1693,7 +1712,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S1_S9_curator_migration_proposal.md"
+        "migration/review/S1_S9_curator_migration_proposal.md",
+        "migration/review/S9_tool_authority_source_candidates.json"
       ]
     },
     {
@@ -1932,7 +1952,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S1_S9_curator_migration_proposal.md"
+        "migration/review/S1_S9_curator_migration_proposal.md",
+        "migration/review/S9_tool_authority_source_candidates.json"
       ]
     },
     {
@@ -2287,7 +2308,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S1_S9_curator_migration_proposal.md"
+        "migration/review/S1_S9_curator_migration_proposal.md",
+        "migration/review/S9_tool_authority_source_candidates.json"
       ]
     },
     {
@@ -2337,7 +2359,10 @@
       "additional_evidence_paths": [
         "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
         "migration/review/Revit_Appendix_E_extraction_review.md",
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "migration/review/S8_shared_parameters_crosscheck.json",
+        "migration/review/Shared_Parameters_migration_review.md",
+        "migration/review/Shared_Parameters_role_crosscheck.json"
       ]
     },
     {
@@ -2378,7 +2403,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S1_S9_curator_migration_proposal.md"
+        "migration/review/S1_S9_curator_migration_proposal.md",
+        "migration/review/S9_tool_authority_source_candidates.json"
       ]
     },
     {
@@ -2905,7 +2931,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Shared_Parameters_role_crosscheck.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3202,7 +3231,14 @@
       "migration/review/S6_migration_review.md",
       "migration/review/S7_S2_S8_crosscheck.json",
       "migration/review/S7_migration_review.md",
-      "migration/review/S8_classification_object_reconciliation.md"
+      "migration/review/S8_classification_object_reconciliation.md",
+      "migration/review/S8_migration_review.md",
+      "migration/review/S8_shared_parameters_crosscheck.json",
+      "migration/review/S9-inventor-vault-industry-verification.md",
+      "migration/review/S9_tool_authority_source_candidates.json",
+      "migration/review/Shared_Parameters_migration_review.md",
+      "migration/review/Shared_Parameters_role_crosscheck.json",
+      "migration/review/Workflow_reference_reconciliation.md"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
