@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 130,
-    "any_reference_ids": 137
+    "additional_text_reference_ids": 147,
+    "any_reference_ids": 154
   },
   "retrieval_batches": {
     "BST": [
@@ -1721,7 +1721,8 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-ANNOTATION-001.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
         "registries/revit/TIVERIT-S4-REVIT-ANNOTATION-TYPE-FIELDS-001.json",
-        "registries/revit/TIVERIT-S4-REVIT-KEYNOTE-CODE-FIELDS-001.json"
+        "registries/revit/TIVERIT-S4-REVIT-KEYNOTE-CODE-FIELDS-001.json",
+        "registries/revit/TIVERIT-S8-REVIT-TAG-PARAMETER-MAPPING-FIELDS-001.json"
       ]
     },
     {
@@ -1947,7 +1948,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1998,7 +2002,11 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-BIM-MODELER-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2110,7 +2118,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2166,7 +2177,8 @@
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-QA-STYLE-001.json",
-        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json"
+        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
+        "registries/revit/TIVERIT-S5-REVIT-PREFLIGHT-CHECK-FIELDS-001.json"
       ]
     },
     {
@@ -2259,7 +2271,11 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_migration_review.md",
-        "registries/cde/TIVERIT-S3-PLATFORM-PERMISSIONS-001.json"
+        "registries/cde/TIVERIT-S3-PLATFORM-PERMISSIONS-001.json",
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-CDE-MANAGER-001.json",
+        "registries/roles/definitions/ROLE-CLIENT-REP-001.json",
+        "registries/roles/definitions/ROLE-DESIGN-LEAD-001.json"
       ]
     },
     {
@@ -2268,7 +2284,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2276,7 +2295,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2408,7 +2430,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2463,7 +2488,11 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-BIM-DETAILER-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2517,7 +2546,8 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
         "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
-        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
+        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-VIEW-PURPOSE-FIELDS-001.json"
       ]
     },
     {
@@ -2560,7 +2590,9 @@
         "migration/review/Shared_Parameters_migration_review.md",
         "migration/review/Shared_Parameters_role_crosscheck.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
-        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json"
+        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json",
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-BIM-STANDARDS-MGR-001.json"
       ]
     },
     {
@@ -2633,7 +2665,9 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-WORKSHARING-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-WORKSHARING-001.json",
+        "registries/revit/TIVERIT-S6-REVIT-WORKSET-PURPOSE-FIELDS-001.json",
+        "registries/revit/TIVERIT-S6-REVIT-WORKSHARING-SESSION-FIELDS-001.json"
       ]
     },
     {
@@ -2668,7 +2702,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2894,7 +2931,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
-        "migration/review/S1_S9_gap_reconciliation.json"
+        "migration/review/S1_S9_gap_reconciliation.json",
+        "registries/roles/REG-ROLE-001.json"
       ]
     },
     {
@@ -2903,7 +2941,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2911,7 +2952,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3033,7 +3077,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3191,7 +3238,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Shared_Parameters_role_crosscheck.json",
-        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json",
+        "registries/roles/REG-ROLE-001.json"
       ]
     },
     {
@@ -3218,7 +3266,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3234,7 +3285,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3242,7 +3296,11 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-BIM-DIRECTOR-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3250,7 +3308,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3258,7 +3319,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3266,7 +3330,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/roles/REG-ROLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3619,7 +3686,20 @@
       "registries/revit/TIVERIT-S4-REVIT-INPLACE-EXCEPTION-FIELDS-001.json",
       "registries/revit/TIVERIT-S4-REVIT-KEYNOTE-CODE-FIELDS-001.json",
       "registries/revit/TIVERIT-S4-REVIT-MATERIAL-DEFINITION-FIELDS-001.json",
-      "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
+      "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-VIEW-PURPOSE-FIELDS-001.json",
+      "registries/revit/TIVERIT-S5-REVIT-PREFLIGHT-CHECK-FIELDS-001.json",
+      "registries/revit/TIVERIT-S6-REVIT-WORKSET-PURPOSE-FIELDS-001.json",
+      "registries/revit/TIVERIT-S6-REVIT-WORKSHARING-SESSION-FIELDS-001.json",
+      "registries/revit/TIVERIT-S8-REVIT-TAG-PARAMETER-MAPPING-FIELDS-001.json",
+      "registries/roles/REG-ROLE-001.json",
+      "registries/roles/definitions/ROLE-BIM-DETAILER-001.json",
+      "registries/roles/definitions/ROLE-BIM-DIRECTOR-001.json",
+      "registries/roles/definitions/ROLE-BIM-MODELER-001.json",
+      "registries/roles/definitions/ROLE-BIM-STANDARDS-MGR-001.json",
+      "registries/roles/definitions/ROLE-CDE-MANAGER-001.json",
+      "registries/roles/definitions/ROLE-CLIENT-REP-001.json",
+      "registries/roles/definitions/ROLE-DESIGN-LEAD-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
