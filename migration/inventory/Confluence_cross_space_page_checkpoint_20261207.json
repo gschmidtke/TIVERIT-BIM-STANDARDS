@@ -1497,7 +1497,8 @@
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json",
-        "registries/tool-authority/REG-S9-TOOL-AUTHORITY-001.json"
+        "registries/tool-authority/REG-S9-TOOL-AUTHORITY-001.json",
+        "conformance/abstract/S9/ATS-S9-TOOL-AUTHORITY-001.json"
       ]
     },
     {
@@ -3793,7 +3794,19 @@
       "conformance/abstract/S8/ATS-S8-ASSET-FIELD-TRACEABILITY-001.json",
       "conformance/abstract/S8/ATS-S8-PARAM-004.json",
       "conformance/abstract/S8/ATS-S8-PARAM-006.json",
-      "conformance/abstract/S8/ATS-S8-PARAM-DEPRECATION-001.json"
+      "conformance/abstract/S8/ATS-S8-PARAM-DEPRECATION-001.json",
+      "conformance/abstract/S9/ATS-S9-TOOL-AUTHORITY-001.json",
+      "conformance/coverage/TIVERIT-CONFORMANCE-COVERAGE-001.json",
+      "conformance/executable/python/ETS-S8-PARAM-004-PYTHON.json",
+      "conformance/executable/revit/ETS-REVIT-DATUM-001-REVIT.json",
+      "conformance/executable/revit/ETS-REVIT-NAMING-001-REVIT.json",
+      "conformance/executable/revit/ETS-REVIT-PARAM-BINDING-001-REVIT.json",
+      "conformance/executable/revit/ETS-REVIT-TEMPLATE-CONTENT-001-REVIT.json",
+      "conformance/executable/revit/ETS-REVIT-VIEW-TEMPLATE-001-REVIT.json",
+      "conformance/executable/revit/ETS-REVIT-WORKSET-001-REVIT.json",
+      "conformance/executable/revit/ETS-S6-COORD-003-REVIT.json",
+      "conformance/fixtures/S6/FIX-S6-COORD-003-FAIL.json",
+      "conformance/fixtures/S6/FIX-S6-COORD-003-INDETERMINATE.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
