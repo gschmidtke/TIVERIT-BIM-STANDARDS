@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 129,
-    "any_reference_ids": 136
+    "additional_text_reference_ids": 130,
+    "any_reference_ids": 137
   },
   "retrieval_batches": {
     "BST": [
@@ -438,7 +438,8 @@
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json",
-        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
+        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-FAMILY-CONTENT-FIELDS-001.json"
       ]
     },
     {
@@ -1252,7 +1253,8 @@
         "migration/review/S8_shared_parameters_crosscheck.json",
         "migration/review/Shared_Parameters_role_crosscheck.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
-        "workflows/TIVERIT-SP-REGISTRY-001.json"
+        "workflows/TIVERIT-SP-REGISTRY-001.json",
+        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json"
       ]
     },
     {
@@ -1444,7 +1446,9 @@
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/S4_migration_review.md",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-FAMILY-NAMING-001.json",
-        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
+        "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-FAMILY-CONTENT-FIELDS-001.json"
       ]
     },
     {
@@ -1623,7 +1627,8 @@
         "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
         "migration/review/S2_S8_crosscheck.json",
         "migration/review/S8_shared_parameters_crosscheck.json",
-        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
+        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
+        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json"
       ]
     },
     {
@@ -1714,7 +1719,9 @@
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-ANNOTATION-001.json",
-        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json"
+        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-ANNOTATION-TYPE-FIELDS-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-KEYNOTE-CODE-FIELDS-001.json"
       ]
     },
     {
@@ -1921,7 +1928,9 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-GRAPHICS-001.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-GRAPHICS-CONTROL-FIELDS-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
       ]
     },
     {
@@ -2048,7 +2057,8 @@
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
-        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
+        "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json"
       ]
     },
     {
@@ -2236,7 +2246,8 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-FAMILY-NAMING-001.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
-        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
+        "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json"
       ]
     },
     {
@@ -2504,7 +2515,9 @@
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
-        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
+        "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
       ]
     },
     {
@@ -2513,7 +2526,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2543,7 +2559,8 @@
         "migration/review/S8_shared_parameters_crosscheck.json",
         "migration/review/Shared_Parameters_migration_review.md",
         "migration/review/Shared_Parameters_role_crosscheck.json",
-        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
+        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
+        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json"
       ]
     },
     {
@@ -2570,7 +2587,9 @@
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
         "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
         "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
-        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json",
+        "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
+        "registries/naming/TIVERIT-S4-REVIT-MODEL-FILE-NAMING-FIELDS-001.json"
       ]
     },
     {
@@ -2732,7 +2751,8 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-TEMPLATES-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-TEMPLATES-001.json",
+        "registries/revit/TIVERIT-S3-REVIT-TEMPLATE-CONTENT-FIELDS-001.json"
       ]
     },
     {
@@ -2818,7 +2838,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-MATERIALS-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-MATERIALS-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-MATERIAL-DEFINITION-FIELDS-001.json"
       ]
     },
     {
@@ -2905,7 +2926,9 @@
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-MODELING-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-MODELING-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-FAMILY-CONTENT-FIELDS-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-INPLACE-EXCEPTION-FIELDS-001.json"
       ]
     },
     {
@@ -2934,7 +2957,8 @@
       "additional_evidence_paths": [
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
+        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
       ]
     },
     {
@@ -3373,7 +3397,9 @@
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
         "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json",
         "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
-        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json",
+        "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
+        "registries/naming/TIVERIT-S4-REVIT-MODEL-FILE-NAMING-FIELDS-001.json"
       ]
     },
     {
@@ -3582,7 +3608,18 @@
       "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json",
       "registries/links/TIVERIT-S6-LINK-REGISTRY-001.json",
       "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
-      "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
+      "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json",
+      "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
+      "registries/naming/TIVERIT-S4-REVIT-MODEL-FILE-NAMING-FIELDS-001.json",
+      "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json",
+      "registries/revit/TIVERIT-S3-REVIT-TEMPLATE-CONTENT-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-ANNOTATION-TYPE-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-FAMILY-CONTENT-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-GRAPHICS-CONTROL-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-INPLACE-EXCEPTION-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-KEYNOTE-CODE-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-MATERIAL-DEFINITION-FIELDS-001.json",
+      "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
