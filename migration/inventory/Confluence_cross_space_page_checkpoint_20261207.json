@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 93,
-    "any_reference_ids": 104
+    "additional_text_reference_ids": 107,
+    "any_reference_ids": 118
   },
   "retrieval_batches": {
     "BST": [
@@ -407,7 +407,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -427,7 +430,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
       ]
     },
     {
@@ -438,7 +442,9 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Confluence_enrichment_harvest.md"
+        "migration/review/Confluence_enrichment_harvest.md",
+        "standards/S1-core-governance/TIVERIT-BIM-STD-S1-CORE-GOV-EP001.json",
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
       ]
     },
     {
@@ -492,7 +498,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Confluence_enrichment_harvest.md"
+        "migration/review/Confluence_enrichment_harvest.md",
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
       ]
     },
     {
@@ -503,7 +510,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Confluence_enrichment_harvest.md"
+        "migration/review/Confluence_enrichment_harvest.md",
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
       ]
     },
     {
@@ -571,7 +579,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-INF-REQ-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -611,7 +622,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -651,7 +665,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-TIDP-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -694,7 +711,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-INF-REQ-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -790,7 +810,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S1-core-governance/TIVERIT-BIM-STD-S1-ROLES-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -822,7 +845,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-INF-REQ-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -830,7 +856,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S1-core-governance/TIVERIT-BIM-STD-S1-CORE-GOV-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -873,7 +902,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1099,7 +1131,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-PIR-001.json"
       ]
     },
     {
@@ -1108,7 +1141,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-MIDP-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1118,7 +1154,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-AIR-001.json"
       ]
     },
     {
@@ -1129,7 +1166,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-SEL-GOV-001.json"
       ]
     },
     {
@@ -1167,7 +1205,8 @@
       "additional_evidence_paths": [
         "migration/review/Revit_QA_export_boundary_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
       ]
     },
     {
@@ -1204,7 +1243,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_QA_export_boundary_review.md",
-        "migration/review/Revit_configuration_asset_resolution.json"
+        "migration/review/Revit_configuration_asset_resolution.json",
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
       ]
     },
     {
@@ -1213,7 +1253,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1249,7 +1292,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3089,7 +3135,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3097,7 +3146,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3107,7 +3159,9 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Confluence_enrichment_harvest.md"
+        "migration/review/Confluence_enrichment_harvest.md",
+        "standards/S1-core-governance/TIVERIT-BIM-STD-S1-CORE-GOV-EP001.json",
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
       ]
     },
     {
@@ -3288,7 +3342,17 @@
       "instructions/shared-parameters/TIVERIT-BIM-STD-L6-SP-GEN-TXT-001.json",
       "registries/asset-data/TIVERIT-S8-ASSET-CARRIER-MAPPING-FIELDS-001.json",
       "registries/asset-data/TIVERIT-S8-ASSET-FIELD-DEFINITION-FIELDS-001.json",
-      "registries/automation/REG-S9-AUTOMATION-001.json"
+      "registries/automation/REG-S9-AUTOMATION-001.json",
+      "standards/S1-core-governance/TIVERIT-BIM-STD-S1-CORE-GOV-EP001.json",
+      "standards/S1-core-governance/TIVERIT-BIM-STD-S1-ROLES-001.json",
+      "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-AIR-001.json",
+      "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-INF-REQ-EP001.json",
+      "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json",
+      "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-MIDP-001.json",
+      "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-PIR-001.json",
+      "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-SEL-GOV-001.json",
+      "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-TIDP-001.json",
+      "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
