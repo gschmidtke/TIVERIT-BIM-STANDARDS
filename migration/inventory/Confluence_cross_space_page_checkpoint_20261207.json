@@ -1417,7 +1417,9 @@
         "migration/review/S8_shared_parameters_crosscheck.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
         "registries/classification/TIVERIT-S8-CLASSIFICATION-MAPPING-FIELDS-001.json",
-        "registries/classification/TIVERIT-S8-CLASSIFICATION-SYSTEM-FIELDS-001.json"
+        "registries/classification/TIVERIT-S8-CLASSIFICATION-SYSTEM-FIELDS-001.json",
+        "conformance/abstract/ATS-S8-CLASSIFICATION-ASSIGNMENT-001.json",
+        "conformance/abstract/ATS-S8-CLASSIFICATION-DEPRECATION-001.json"
       ]
     },
     {
@@ -1933,7 +1935,8 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-GRAPHICS-001.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
         "registries/revit/TIVERIT-S4-REVIT-GRAPHICS-CONTROL-FIELDS-001.json",
-        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
+        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
+        "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json"
       ]
     },
     {
@@ -2556,7 +2559,8 @@
         "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
-        "registries/revit/TIVERIT-S4-REVIT-VIEW-PURPOSE-FIELDS-001.json"
+        "registries/revit/TIVERIT-S4-REVIT-VIEW-PURPOSE-FIELDS-001.json",
+        "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json"
       ]
     },
     {
@@ -3513,7 +3517,8 @@
         "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json",
-        "registries/bep/TIVERIT-BEP-SOFTWARE-ENVIRONMENT-FIELDS-001.json"
+        "registries/bep/TIVERIT-BEP-SOFTWARE-ENVIRONMENT-FIELDS-001.json",
+        "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json"
       ]
     },
     {
@@ -3745,7 +3750,19 @@
       "registries/roles/role-resolution-map.json",
       "registries/semantic-domains/TIVERIT-S8-SEMANTIC-DOMAINS-001.json",
       "registries/system-routing/TIVERIT-SYSTEM-ROUTING-001.json",
-      "registries/tool-authority/REG-S9-TOOL-AUTHORITY-001.json"
+      "registries/tool-authority/REG-S9-TOOL-AUTHORITY-001.json",
+      "bridges/README.md",
+      "bridges/ids/TIVERIT-BRIDGE-IDS-S8-PARAM-004-001.json",
+      "conformance/README.md",
+      "conformance/abstract/ATS-S8-CLASSIFICATION-ASSIGNMENT-001.json",
+      "conformance/abstract/ATS-S8-CLASSIFICATION-DEPRECATION-001.json",
+      "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json",
+      "conformance/abstract/S3/ATS-REVIT-TEMPLATE-CONTENT-001.json",
+      "conformance/abstract/S4/ATS-REVIT-ANNOTATION-TYPE-001.json",
+      "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json",
+      "conformance/abstract/S4/ATS-REVIT-FAMILY-CONTENT-001.json",
+      "conformance/abstract/S4/ATS-REVIT-GRAPHICS-CONTROL-001.json",
+      "conformance/abstract/S4/ATS-REVIT-MODEL-FILE-NAMING-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
