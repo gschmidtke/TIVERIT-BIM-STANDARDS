@@ -1228,7 +1228,9 @@
         "curation/S8-ASSET-AND-REVIT-NAMING-CLOSURE-001.md",
         "migration/review/S2_S8_crosscheck.json",
         "migration/review/S7_S2_S8_crosscheck.json",
-        "migration/review/S8_shared_parameters_crosscheck.json"
+        "migration/review/S8_shared_parameters_crosscheck.json",
+        "registries/asset-data/TIVERIT-S8-ASSET-CARRIER-MAPPING-FIELDS-001.json",
+        "registries/asset-data/TIVERIT-S8-ASSET-FIELD-DEFINITION-FIELDS-001.json"
       ]
     },
     {
@@ -1545,7 +1547,8 @@
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json",
-        "migration/review/S9_tool_authority_source_candidates.json"
+        "migration/review/S9_tool_authority_source_candidates.json",
+        "registries/automation/REG-S9-AUTOMATION-001.json"
       ]
     },
     {
@@ -1798,7 +1801,8 @@
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-GRAPHICS-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-GRAPHICS-001.json",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json"
       ]
     },
     {
@@ -2018,7 +2022,8 @@
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-QA-STYLE-001.json"
       ]
     },
     {
@@ -2335,7 +2340,8 @@
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json"
       ]
     },
     {
@@ -2431,7 +2437,8 @@
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-WORKSHARING-001.json"
       ]
     },
     {
@@ -2547,7 +2554,8 @@
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-TEMPLATES-001.json"
       ]
     },
     {
@@ -2660,7 +2668,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Revit_Appendix_E_extraction_review.md"
+        "migration/review/Revit_Appendix_E_extraction_review.md",
+        "instructions/shared-parameters/TIVERIT-BIM-STD-L6-SP-GEN-TXT-001.json"
       ]
     },
     {
@@ -2727,7 +2736,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Revit_Appendix_E_extraction_review.md"
+        "migration/review/Revit_Appendix_E_extraction_review.md",
+        "instructions/shared-parameters/TIVERIT-BIM-STD-L6-SP-GEN-REG-001.json"
       ]
     },
     {
@@ -2741,7 +2751,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
-        "migration/review/Revit_configuration_asset_resolution.json"
+        "migration/review/Revit_configuration_asset_resolution.json",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json"
       ]
     },
     {
@@ -3112,7 +3123,8 @@
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-TITLEBLOCK-001.json"
       ]
     },
     {
@@ -3266,7 +3278,17 @@
       "instructions/revit/TIVERIT-BIM-INS-REVIT-MODELING-001.json",
       "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
       "instructions/revit/TIVERIT-BIM-INS-REVIT-NAVIS-EXPORT-001.json",
-      "instructions/revit/TIVERIT-BIM-INS-REVIT-PARAMETERS-001.json"
+      "instructions/revit/TIVERIT-BIM-INS-REVIT-PARAMETERS-001.json",
+      "instructions/revit/TIVERIT-BIM-INS-REVIT-QA-STYLE-001.json",
+      "instructions/revit/TIVERIT-BIM-INS-REVIT-TEMPLATES-001.json",
+      "instructions/revit/TIVERIT-BIM-INS-REVIT-TITLEBLOCK-001.json",
+      "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
+      "instructions/revit/TIVERIT-BIM-INS-REVIT-WORKSHARING-001.json",
+      "instructions/shared-parameters/TIVERIT-BIM-STD-L6-SP-GEN-REG-001.json",
+      "instructions/shared-parameters/TIVERIT-BIM-STD-L6-SP-GEN-TXT-001.json",
+      "registries/asset-data/TIVERIT-S8-ASSET-CARRIER-MAPPING-FIELDS-001.json",
+      "registries/asset-data/TIVERIT-S8-ASSET-FIELD-DEFINITION-FIELDS-001.json",
+      "registries/automation/REG-S9-AUTOMATION-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
