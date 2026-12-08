@@ -10,10 +10,10 @@
     "BST": 306,
     "BSA": 13,
     "ZEN": 4,
-    "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
     "additional_text_reference_ids": 148,
-    "any_reference_ids": 155
+    "any_reference_ids": 155,
+    "no_direct_reference_ids": 168
   },
   "retrieval_batches": {
     "BST": [
@@ -78,12 +78,11 @@
     "migration/S8/S8_asset_metadata_source_inventory.json"
   ],
   "metric_cautions": [
-    "Sixteen existing migration inventory JSON files cross-referenced; other object provenance, reviews, PRs and source meaning not yet exhaustively mapped. Unreferenced does not mean missing.",
-    "Inventory ID reference is not semantic migration or approval.",
-    "Source revisions and page bodies not inspected in bulk.",
-    "Archived, restricted, attachments and other sites unverified.",
-    "Page titles and raw bodies withheld from public repository.",
-    "BSA source derivations need semantic deduplication."
+    "G1 is reference coverage, not semantic migration completion.",
+    "A numeric ID occurrence can be a historical mention rather than actual source provenance.",
+    "A current-main page-ID absence does not establish a missing requirement or permission to copy.",
+    "Confluence current accessible pages only: archived/restricted, attachments and other sites unverified.",
+    "BSA may derive from BST, source lineage needs review; client/ISO protected data not republished."
   ],
   "pages": [
     {
@@ -91,131 +90,147 @@
       "page_id": "13565963",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "13631502",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "13631512",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14156041",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14156055",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14156068",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14156081",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14516227",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14548993",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14549001",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BSA",
       "page_id": "14680065",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "14843905",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BSA",
       "page_id": "39583745",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2228229",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2228244",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2228259",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -224,27 +239,29 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json",
         "migration/review/S9_tool_authority_source_candidates.json",
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-TOOLS-AUTHORITY-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2326562",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md",
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -253,24 +270,26 @@
       "current_main_inventory_paths": [
         "migration/inventory/S1_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2326593",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -279,112 +298,126 @@
       "current_main_inventory_paths": [
         "migration/inventory/S1_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2359298",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2359307",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2359319",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2359345",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425079",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425093",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425106",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425119",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425140",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425148",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425156",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425173",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425211",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -393,38 +426,42 @@
       "current_main_inventory_paths": [
         "migration/inventory/S8_classification_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S8_classification_object_reconciliation.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2425234",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2425298",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2425313",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -433,315 +470,348 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_families_modeling_hygiene_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json",
         "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json",
         "registries/revit/TIVERIT-S4-REVIT-FAMILY-CONTENT-FIELDS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2425347",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md",
         "standards/S1-core-governance/TIVERIT-BIM-STD-S1-CORE-GOV-EP001.json",
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2457621",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2457645",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2457659",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2457681",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2457695",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "standards/S6-collaboration-linking-shared-coordinates/TIVERIT-BIM-STD-S6-COLLAB-LINK-COORDS-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2457714",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md",
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2457722",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md",
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2588678",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2588716",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2588726",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2588734",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2588751",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2588789",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S4_migration_review.md",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2588799",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2588809",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-INF-REQ-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2621451",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2621463",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2621471",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2621480",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2621496",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2621510",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2687005",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2687013",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2687053",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2687082",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-TIDP-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2719756",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2719766",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_workflow_instruction_resolution_map.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2719781",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2719805",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2719824",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-INF-REQ-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2719832",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S4_migration_review.md",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
         "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -750,60 +820,67 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S9_tool_authority_source_candidates.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2719848",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2785302",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2785323",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2785348",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2785358",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2785368",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -812,71 +889,78 @@
       "current_main_inventory_paths": [
         "migration/inventory/S8_classification_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S8_classification_object_reconciliation.md",
         "migration/review/S8_migration_review.md",
         "migration/review/S8_shared_parameters_crosscheck.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2785415",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S1-core-governance/TIVERIT-BIM-STD-S1-ROLES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2818073",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2818094",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2818120",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2818143",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-INF-REQ-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2818160",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S1-core-governance/TIVERIT-BIM-STD-S1-CORE-GOV-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -885,12 +969,13 @@
       "current_main_inventory_paths": [
         "migration/inventory/S1_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -899,58 +984,64 @@
       "current_main_inventory_paths": [
         "migration/inventory/S1_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2818184",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md",
         "constitution/architecture/CONTENT-CLASSIFICATION-DOCTRINE.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2818203",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2850825",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2883599",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2883643",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_migration_review.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -959,7 +1050,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/S8_classification_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
@@ -967,66 +1058,74 @@
         "migration/review/S8_migration_review.md",
         "migration/review/S8_shared_parameters_crosscheck.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2883661",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "2883687",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "2949122",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3014657",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3014665",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3014675",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3014683",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -1035,92 +1134,102 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_worksets_worksharing_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3014720",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3014740",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3014761",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json",
         "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json",
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3047445",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3047453",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3047471",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3047479",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3047509",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3047517",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -1129,117 +1238,126 @@
       "current_main_inventory_paths": [
         "migration/S7/S7_source_inventory_round_001.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
         "migration/review/S7_migration_review.md",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json",
         "registries/delivery-states/TIVERIT-S7-DELIVERY-STATES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3047569",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3309569",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-PIR-001.json",
         "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3407873",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-MIDP-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3538945",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-AIR-001.json",
         "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3637249",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-SEL-GOV-001.json",
         "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3670017",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Shared_Parameters_migration_review.md",
         "migration/review/Shared_Parameters_role_crosscheck.json",
         "standards/shared-parameters/TIVERIT-BIM-STD-S2-PARAM-SP-GOV-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3702785",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "migration/review/Shared_Parameters_migration_review.md",
         "migration/review/Shared_Parameters_role_crosscheck.json",
         "standards/shared-parameters/TIVERIT-BIM-STD-S2-PARAM-SP-GOV-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3735560",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_QA_export_boundary_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1249,7 +1367,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/S8_shared_parameter_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
@@ -1260,39 +1378,43 @@
         "workflows/TIVERIT-SP-REGISTRY-001.json",
         "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json",
         "registries/semantic-domains/TIVERIT-S8-SEMANTIC-DOMAINS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3866625",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "3899424",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_QA_export_boundary_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "3964929",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1301,7 +1423,7 @@
       "current_main_inventory_paths": [
         "migration/S8/S8_asset_metadata_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/S8-ASSET-AND-REVIT-NAMING-CLOSURE-001.md",
@@ -1312,7 +1434,8 @@
         "registries/asset-data/TIVERIT-S8-ASSET-FIELD-DEFINITION-FIELDS-001.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
         "conformance/abstract/S8/ATS-S8-ASSET-FIELD-TRACEABILITY-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1321,19 +1444,21 @@
       "current_main_inventory_paths": [
         "migration/inventory/S1_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4292609",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1342,64 +1467,70 @@
       "current_main_inventory_paths": [
         "migration/S7/S7_source_inventory_round_001.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
         "migration/review/S7_migration_review.md",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json",
         "registries/deliverables/TIVERIT-S7-EXCHANGE-DELIVERABLE-FIELDS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4292626",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_migration_review.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4292636",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4292644",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4292652",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4423681",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4423696",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
@@ -1408,7 +1539,8 @@
         "registries/delivery-states/TIVERIT-S7-DELIVERY-STATES-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json",
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1417,7 +1549,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/S8_classification_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S8_classification_object_reconciliation.md",
@@ -1427,7 +1559,8 @@
         "registries/classification/TIVERIT-S8-CLASSIFICATION-SYSTEM-FIELDS-001.json",
         "conformance/abstract/ATS-S8-CLASSIFICATION-ASSIGNMENT-001.json",
         "conformance/abstract/ATS-S8-CLASSIFICATION-DEPRECATION-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1436,12 +1569,13 @@
       "current_main_inventory_paths": [
         "migration/inventory/S1_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1450,7 +1584,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_families_modeling_hygiene_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_configuration_asset_resolution.json",
@@ -1460,7 +1594,8 @@
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "registries/revit/TIVERIT-S4-REVIT-FAMILY-CONTENT-FIELDS-001.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1469,8 +1604,9 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1480,7 +1616,7 @@
         "migration/S7/S7_source_inventory_round_001.json",
         "migration/S8/S8_asset_metadata_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
@@ -1489,7 +1625,8 @@
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
         "registries/deliverables/TIVERIT-S7-ASSET-LIFECYCLE-SCHEMA-FIELDS-001.json",
         "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1499,136 +1636,150 @@
         "migration/inventory/S9_inventor_source_inventory.json",
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json",
         "registries/tool-authority/REG-S9-TOOL-AUTHORITY-001.json",
         "conformance/abstract/S9/ATS-S9-TOOL-AUTHORITY-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4587521",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S4_migration_review.md",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-MODEL-BREAKDOWN-001.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4620289",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4620297",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4685825",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4718598",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4784129",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json",
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4849665",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "4882433",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-MILESTONE-VS-EXCHANGE-EP001.json",
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4882441",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/links/TIVERIT-S6-LINK-REGISTRY-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "4915201",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5046273",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5046281",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5079041",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -1637,7 +1788,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/S8_shared_parameter_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
@@ -1645,15 +1796,17 @@
         "migration/review/S8_shared_parameters_crosscheck.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
         "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "5242881",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -1663,62 +1816,69 @@
         "migration/inventory/S9_inventor_source_inventory.json",
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json",
         "migration/review/S9_tool_authority_source_candidates.json",
         "registries/automation/REG-S9-AUTOMATION-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "5406721",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5472257",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5505027",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5570561",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5799945",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5799955",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -1729,7 +1889,7 @@
         "migration/inventory/Revit_annotations_tags_source_inventory.json",
         "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
@@ -1740,86 +1900,96 @@
         "registries/revit/TIVERIT-S4-REVIT-KEYNOTE-CODE-FIELDS-001.json",
         "registries/revit/TIVERIT-S8-REVIT-TAG-PARAMETER-MAPPING-FIELDS-001.json",
         "inbox/detail-annotation-2026-11-05/PROPOSAL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "5832715",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "5898250",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5898258",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "5963777",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5963794",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5963809",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5996555",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5996582",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "5996590",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -1829,7 +1999,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/Revit_QA_preflight_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
@@ -1843,7 +2013,8 @@
         "workflows/W7/TIVERIT-BIM-WF-W7-2-QAQC-VALIDATION-001.json",
         "workflows/W8/TIVERIT-BIM-WF-W8-1-IFC-EXCHANGE-EXPORT-001.json",
         "workflows/W8/TIVERIT-BIM-WF-W8-2-PROJECT-CLOSEOUT-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1853,13 +2024,14 @@
         "migration/inventory/S9_inventor_source_inventory.json",
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S9_tool_authority_source_candidates.json",
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-VAULT-AUTHORITY-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1869,48 +2041,53 @@
         "migration/inventory/S9_inventor_source_inventory.json",
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md",
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-CONTENT-LIFECYCLE-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6160385",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6160393",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6160402",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6193156",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -1919,11 +2096,12 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_adjacent_interoperability_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/W6/TIVERIT-BIM-WF-W6.3-INVENTOR-REVIT-EXPORT-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1932,8 +2110,9 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_inventor_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -1944,7 +2123,7 @@
         "migration/inventory/Revit_phasing_design_options_source_inventory.json",
         "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
@@ -1955,55 +2134,61 @@
         "registries/revit/TIVERIT-S4-REVIT-GRAPHICS-CONTROL-FIELDS-001.json",
         "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
         "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6193214",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6193228",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-TECHNICAL-DIRECTOR-TECH-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6225931",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6291457",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6324235",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2012,45 +2197,49 @@
       "current_main_inventory_paths": [
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
         "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
         "registries/coordination/TIVERIT-S5-NAVISWORKS-CLASH-MATRIX-FIELDS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6324296",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-BIM-MODELER-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6357009",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6357020",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_configuration_asset_resolution.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2059,8 +2248,9 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_adjacent_interoperability_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2069,11 +2259,12 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_inventor_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-MFG-DOC-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2082,7 +2273,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
@@ -2093,7 +2284,8 @@
         "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "inbox/detail-annotation-2026-11-05/PROPOSAL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2102,14 +2294,15 @@
       "current_main_inventory_paths": [
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
         "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
         "registries/deliverables/TIVERIT-S7-NAVISWORKS-OUTPUT-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2118,61 +2311,67 @@
       "current_main_inventory_paths": [
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
         "registries/deliverables/TIVERIT-S7-NAVISWORKS-OUTPUT-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6357114",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S9_tool_authority_source_candidates.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6357124",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-LAND-PRODUCER-SHOWSET-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6357139",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6422529",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6422537",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2181,12 +2380,13 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-PARAMETERS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2196,7 +2396,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/Revit_QA_preflight_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
@@ -2207,71 +2407,79 @@
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
         "registries/revit/TIVERIT-S5-REVIT-PREFLIGHT-CHECK-FIELDS-001.json",
         "inbox/detail-annotation-2026-11-05/PROPOSAL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6422580",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/cde/TIVERIT-S3-FOLDER-ARCHITECTURE-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6455307",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6488065",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6520833",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6553603",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6586376",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6651916",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2280,7 +2488,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
@@ -2290,14 +2498,15 @@
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
         "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6651950",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_migration_review.md",
@@ -2309,31 +2518,34 @@
         "registries/roles/definitions/ROLE-INFORMATION-MANAGER-001.json",
         "registries/roles/definitions/ROLE-MAIN-CONTRACTOR-REP-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6651962",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-PROJECT-BIM-COORDINATOR-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6651970",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-CONTROLS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2342,11 +2554,12 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_adjacent_interoperability_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "instructions/S9/TIVERIT-BIM-INS-S9-INVENTOR-REVIT-EXPORT-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2355,29 +2568,32 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-LEVELS-GRIDS-001.json",
         "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6684726",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6717441",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2387,62 +2603,68 @@
         "migration/inventory/S9_inventor_source_inventory.json",
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-IDENTITY-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6782992",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6815745",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6848513",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/TIVERIT-S3-ACC-ONBOARDING-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6848529",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6848538",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6848571",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
@@ -2451,104 +2673,115 @@
         "registries/cde/TIVERIT-S3-RECORDS-RETENTION-001.json",
         "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6848579",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6848593",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-LIGHTING-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6881319",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6881327",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6881335",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "6881343",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
         "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json",
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6881351",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6881361",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-BIM-DETAILER-001.json",
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "6979608",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7241729",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2559,13 +2792,14 @@
         "migration/inventory/Revit_adjacent_interoperability_inventory.json",
         "migration/inventory/S9_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S9_tool_authority_source_candidates.json",
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-REVIT-EXCHANGE-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2576,7 +2810,7 @@
         "migration/inventory/Revit_phasing_design_options_source_inventory.json",
         "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
@@ -2590,30 +2824,33 @@
         "registries/revit/TIVERIT-S4-REVIT-VIEW-PURPOSE-FIELDS-001.json",
         "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json",
         "conformance/abstract/S4/ATS-REVIT-PHASING-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7241772",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7241780",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S6-collaboration-linking-shared-coordinates/BIM-STD-CF-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2623,7 +2860,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/S8_shared_parameter_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
@@ -2636,28 +2873,30 @@
         "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json",
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-BIM-STANDARDS-MGR-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7241803",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
         "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json",
         "migration/crosschecks/S5_S2_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7241811",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
@@ -2668,19 +2907,21 @@
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "registries/naming/TIVERIT-S4-REVIT-MODEL-FILE-NAMING-FIELDS-001.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7307286",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2689,13 +2930,14 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_inventor_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S9_tool_authority_source_candidates.json",
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-VAULT-RELEASE-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2705,7 +2947,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/Revit_worksets_worksharing_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
@@ -2714,15 +2956,17 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-WORKSHARING-001.json",
         "registries/revit/TIVERIT-S6-REVIT-WORKSET-PURPOSE-FIELDS-001.json",
         "registries/revit/TIVERIT-S6-REVIT-WORKSHARING-SESSION-FIELDS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7340072",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2731,52 +2975,58 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_inventor_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7372844",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7372863",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-VIDEO-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7405577",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7405599",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7405619",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2786,7 +3036,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/S7/S7_source_inventory_round_001.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
@@ -2795,31 +3045,35 @@
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-DOC-EXPORT-001.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7438389",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7471106",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7471119",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2829,7 +3083,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
@@ -2837,79 +3091,89 @@
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-TEMPLATES-001.json",
         "registries/revit/TIVERIT-S3-REVIT-TEMPLATE-CONTENT-FIELDS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7536669",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7536684",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7536694",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7536711",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7569439",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7569447",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7634965",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7634978",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7634989",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -2918,13 +3182,14 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-MATERIALS-001.json",
         "registries/revit/TIVERIT-S4-REVIT-MATERIAL-DEFINITION-FIELDS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2933,12 +3198,13 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2947,19 +3213,20 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "instructions/shared-parameters/TIVERIT-BIM-STD-L6-SP-GEN-TXT-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7700514",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
@@ -2967,7 +3234,8 @@
         "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -2976,7 +3244,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/S1_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
@@ -2984,31 +3252,34 @@
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-QAQC-AUTHORITY-001.json",
         "registries/roles/definitions/ROLE-TOOL-AUTHORITY-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7700543",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-SFX-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7700551",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-ELECTRICAL-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3018,7 +3289,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/Revit_families_modeling_hygiene_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
@@ -3026,7 +3297,8 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-MODELING-001.json",
         "registries/revit/TIVERIT-S4-REVIT-FAMILY-CONTENT-FIELDS-001.json",
         "registries/revit/TIVERIT-S4-REVIT-INPLACE-EXCEPTION-FIELDS-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3035,12 +3307,13 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "instructions/shared-parameters/TIVERIT-BIM-STD-L6-SP-GEN-REG-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3049,7 +3322,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_phasing_design_options_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
@@ -3057,19 +3330,21 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
         "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
         "conformance/abstract/S4/ATS-REVIT-PHASING-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7798804",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
         "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3078,11 +3353,12 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3091,7 +3367,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
@@ -3099,87 +3375,97 @@
         "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
         "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json",
         "registries/deliverables/TIVERIT-S7-NAVISWORKS-OUTPUT-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7897089",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7897097",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7897105",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7929892",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-PROJECT-BIM-MANAGER-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7962625",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7962634",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
         "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "7962642",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7995410",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "7995420",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -3188,7 +3474,7 @@
       "current_main_inventory_paths": [
         "migration/S7/S7_source_inventory_round_001.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
@@ -3197,18 +3483,20 @@
         "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json",
         "registries/delivery-states/TIVERIT-S7-DELIVERY-STATES-001.json",
         "migration/crosschecks/S3_S2_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8060937",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "workflows/TIVERIT-S3-ACC-ONBOARDING-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3217,19 +3505,21 @@
       "current_main_inventory_paths": [
         "migration/inventory/S9_inventor_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-VAULT-LIFECYCLE-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8060959",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -3239,7 +3529,7 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json",
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
@@ -3251,15 +3541,17 @@
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAVIS-EXPORT-001.json",
         "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
         "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8093724",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
@@ -3268,7 +3560,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
@@ -3277,22 +3569,24 @@
         "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
         "conformance/abstract/S5/ATS-S5-NAVISWORKS-FEDERATION-INTEGRITY-001.json",
         "conformance/abstract/S5/ATS-S5-NAVISWORKS-TEMP-TRANSFORM-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8126490",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "8126500",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Shared_Parameters_role_crosscheck.json",
@@ -3300,7 +3594,8 @@
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-001.json",
         "registries/roles/definitions/ROLE-MODEL-AUTHOR-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3309,7 +3604,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
@@ -3318,170 +3613,187 @@
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8159266",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-AUDIO-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8192001",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "8192009",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-PROJECT-MANAGER-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8290309",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-BIM-DIRECTOR-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8421379",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-PROJECT-DIRECTOR-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8486927",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-SHOWSET-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "8552453",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-MECHANICAL-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "9076739",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "9076756",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "9109507",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "9175042",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "9273345",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "9469957",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "BST",
       "page_id": "10387457",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "10453000",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "10551299",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md",
         "standards/S1-core-governance/TIVERIT-BIM-STD-S1-CORE-GOV-EP001.json",
         "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3490,7 +3802,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
@@ -3499,7 +3811,8 @@
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-TITLEBLOCK-001.json",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
@@ -3508,7 +3821,7 @@
       "current_main_inventory_paths": [
         "migration/inventory/Navisworks_source_inventory.json"
       ],
-      "reconciliation_state": "inventory_referenced_not_verified",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
@@ -3517,14 +3830,15 @@
         "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
         "conformance/abstract/S5/ATS-S5-NAVISWORKS-FEDERATION-INTEGRITY-001.json",
         "conformance/abstract/S5/ATS-S5-NAVISWORKS-TEMP-TRANSFORM-001.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "11042817",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
@@ -3535,25 +3849,27 @@
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "registries/naming/TIVERIT-S4-REVIT-MODEL-FILE-NAMING-FIELDS-001.json",
         "migration/crosschecks/S4_S2_S3_S5_S7_S8_crosscheck.json"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "13631492",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "14090241",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
@@ -3562,50 +3878,56 @@
         "registries/bep/TIVERIT-BEP-SOFTWARE-ENVIRONMENT-FIELDS-001.json",
         "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "BST",
       "page_id": "14155787",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md"
-      ]
+      ],
+      "reference_state": "page_id_occurrence_found_semantics_unverified"
     },
     {
       "space_key": "ZEN",
       "page_id": "11960564",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "ZEN",
       "page_id": "11960578",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "ZEN",
       "page_id": "11960591",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     },
     {
       "space_key": "ZEN",
       "page_id": "11960604",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
+      "source_use": "reference_only_no_raw_copy",
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
     }
   ],
   "additional_evidence_scope": {
@@ -3889,5 +4211,44 @@
       "render/README.md"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
+  },
+  "g1_checkpoint": {
+    "status": "G1_CURRENT_MAIN_REFERENCE_SCAN_COMPLETE_SEMANTIC_RECONCILIATION_OPEN",
+    "baseline_main": "gschmidtke/TIVERIT-BIM-STANDARDS/main@7628d282fb30e780051adafe936539832a7ae000",
+    "sources_checked": 292,
+    "source_type": "all current-main .md/.json files, including all 16 source-index JSONs",
+    "matches_method": "whole numeric token 6-9 digits matched to source page IDs; exact references/path recorded, no semantic inference",
+    "by_space": {
+      "BST": {
+        "source_pages": 306,
+        "references_in_16_inventory_files": 67,
+        "additional_text_matches": 147,
+        "any_text_or_inventory_reference": 154,
+        "no_direct_reference": 152
+      },
+      "BSA": {
+        "source_pages": 13,
+        "references_in_16_inventory_files": 0,
+        "additional_text_matches": 1,
+        "any_text_or_inventory_reference": 1,
+        "no_direct_reference": 12
+      },
+      "ZEN": {
+        "source_pages": 4,
+        "references_in_16_inventory_files": 0,
+        "additional_text_matches": 0,
+        "any_text_or_inventory_reference": 0,
+        "no_direct_reference": 4
+      }
+    },
+    "unscanned_main_md_json_files": [],
+    "limitations": [
+      "Current main only; unmerged PR heads and version history not indexed",
+      "Files other than .md/.json not text-scanned; binary assets and linked files not inspected",
+      "Page title/body, revisions, attachments and access restrictions not fully reconciled",
+      "Source page references do not imply object equivalence, completeness, normative adoption or approval",
+      "Source IDs missing from current text may still be conceptually consolidated, deliberately excluded or present without traceable identifier"
+    ],
+    "next": "G2 source meaning and successor/lineage reconciliation with page-level dispositions, prioritize BSA, S7/S8, BEP and IDs with no direct references"
   }
 }
