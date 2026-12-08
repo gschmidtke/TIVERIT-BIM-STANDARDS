@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 112,
-    "any_reference_ids": 121
+    "additional_text_reference_ids": 125,
+    "any_reference_ids": 133
   },
   "retrieval_batches": {
     "BST": [
@@ -164,7 +164,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+      ]
     },
     {
       "space_key": "BSA",
@@ -1193,7 +1196,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Shared_Parameters_migration_review.md",
-        "migration/review/Shared_Parameters_role_crosscheck.json"
+        "migration/review/Shared_Parameters_role_crosscheck.json",
+        "standards/shared-parameters/TIVERIT-BIM-STD-S2-PARAM-SP-GOV-001.json"
       ]
     },
     {
@@ -1206,7 +1210,8 @@
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
         "migration/review/Shared_Parameters_migration_review.md",
-        "migration/review/Shared_Parameters_role_crosscheck.json"
+        "migration/review/Shared_Parameters_role_crosscheck.json",
+        "standards/shared-parameters/TIVERIT-BIM-STD-S2-PARAM-SP-GOV-001.json"
       ]
     },
     {
@@ -1238,7 +1243,8 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/S8_shared_parameters_crosscheck.json",
         "migration/review/Shared_Parameters_role_crosscheck.json",
-        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
+        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
+        "workflows/TIVERIT-SP-REGISTRY-001.json"
       ]
     },
     {
@@ -1699,7 +1705,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1779,7 +1788,9 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
-        "migration/review/Workflow_reference_reconciliation.md"
+        "migration/review/Workflow_reference_reconciliation.md",
+        "workflows/W1/TIVERIT-BIM-WF-W1-1-PROJECT-MODEL-SETUP-001.json",
+        "workflows/W1/TIVERIT-BIM-WF-W1-2-CDE-PROJECT-SETUP-001.json"
       ]
     },
     {
@@ -1835,7 +1846,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1906,7 +1920,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1935,7 +1952,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
-        "migration/review/Navisworks_object_reconciliation.md"
+        "migration/review/Navisworks_object_reconciliation.md",
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
       ]
     },
     {
@@ -2016,7 +2034,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
-        "migration/review/Navisworks_object_reconciliation.md"
+        "migration/review/Navisworks_object_reconciliation.md",
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
       ]
     },
     {
@@ -2148,7 +2167,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2289,7 +2311,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/TIVERIT-S3-ACC-ONBOARDING-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2365,7 +2390,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2373,7 +2401,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2480,7 +2511,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2491,7 +2525,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
-        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
       ]
     },
     {
@@ -2517,7 +2552,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
-        "migration/review/S9_tool_authority_source_candidates.json"
+        "migration/review/S9_tool_authority_source_candidates.json",
+        "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-VAULT-RELEASE-001.json"
       ]
     },
     {
@@ -2858,7 +2894,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2884,7 +2923,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
-        "migration/review/Navisworks_object_reconciliation.md"
+        "migration/review/Navisworks_object_reconciliation.md",
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
       ]
     },
     {
@@ -2933,7 +2973,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2979,7 +3022,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "workflows/TIVERIT-S3-ACC-ONBOARDING-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2989,7 +3035,10 @@
         "migration/inventory/S9_inventor_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-VAULT-LIFECYCLE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -3016,7 +3065,8 @@
         "migration/review/Revit_QA_export_boundary_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAVIS-EXPORT-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAVIS-EXPORT-001.json",
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
       ]
     },
     {
@@ -3039,7 +3089,8 @@
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
-        "standards/S5-coordination/TIVERIT-BIM-STD-S5-NAVISWORKS-PROJECT-SETUP-001.json"
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-NAVISWORKS-PROJECT-SETUP-001.json",
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
       ]
     },
     {
@@ -3075,7 +3126,8 @@
         "migration/review/Navisworks_object_reconciliation.md",
         "migration/review/Revit_QA_export_boundary_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/Revit_workflow_instruction_resolution_map.json"
+        "migration/review/Revit_workflow_instruction_resolution_map.json",
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
       ]
     },
     {
@@ -3247,7 +3299,8 @@
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Confluence_enrichment_harvest.md",
-        "migration/review/Navisworks_object_reconciliation.md"
+        "migration/review/Navisworks_object_reconciliation.md",
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
       ]
     },
     {
@@ -3281,7 +3334,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md"
+        "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
       ]
     },
     {
@@ -3427,7 +3481,17 @@
       "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-MFG-DOC-001.json",
       "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-REVIT-EXCHANGE-001.json",
       "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-INVENTOR-VAULT-AUTHORITY-001.json",
-      "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-TOOLS-AUTHORITY-EP001.json"
+      "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-TOOLS-AUTHORITY-EP001.json",
+      "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-VAULT-LIFECYCLE-001.json",
+      "standards/S9-tool-authority-automation/TIVERIT-BIM-STD-S9-VAULT-RELEASE-001.json",
+      "standards/shared-parameters/TIVERIT-BIM-STD-S2-PARAM-SP-GOV-001.json",
+      "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+      "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
+      "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
+      "workflows/TIVERIT-S3-ACC-ONBOARDING-001.json",
+      "workflows/TIVERIT-SP-REGISTRY-001.json",
+      "workflows/W1/TIVERIT-BIM-WF-W1-1-PROJECT-MODEL-SETUP-001.json",
+      "workflows/W1/TIVERIT-BIM-WF-W1-2-CDE-PROJECT-SETUP-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
