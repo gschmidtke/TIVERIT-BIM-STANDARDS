@@ -1740,7 +1740,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ]
     },
     {
@@ -1886,7 +1887,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ]
     },
     {
@@ -1970,7 +1972,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ]
     },
     {
@@ -2234,7 +2237,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ]
     },
     {
@@ -3527,7 +3531,8 @@
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json",
         "registries/bep/TIVERIT-BEP-SOFTWARE-ENVIRONMENT-FIELDS-001.json",
-        "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json"
+        "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json",
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ]
     },
     {
@@ -3829,7 +3834,19 @@
       "schemas/role.schema.json",
       "schemas/shared-parameter-registry.schema.json",
       "schemas/standard.schema.json",
-      "schemas/workflow.schema.json"
+      "schemas/workflow.schema.json",
+      "AGENTS.md",
+      "AI-ROUTING-SAFEGUARD.md",
+      "ARCHITECTURE.md",
+      "CHANGELOG.md",
+      "CONTRIBUTING.md",
+      "CURATION.md",
+      "GOVERNANCE.md",
+      "LICENSE.md",
+      "README.md",
+      "STAR-T-GATE.json",
+      "guides/bep/BEP-ASSEMBLY-MAP.md",
+      "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
