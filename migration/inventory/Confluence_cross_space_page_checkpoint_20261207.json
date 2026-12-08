@@ -10,8 +10,8 @@
     "BST": 306,
     "BSA": 13,
     "ZEN": 4,
-    "referenced_in_5_sample_inventories": 45,
-    "not_yet_cross_referenced": 278
+    "not_yet_cross_referenced": 256,
+    "existing_inventory_referenced": 67
   },
   "retrieval_batches": {
     "BST": [
@@ -62,10 +62,21 @@
     "migration/inventory/S1_source_inventory.json",
     "migration/inventory/S9_inventor_source_inventory.json",
     "migration/S7/S7_source_inventory_round_001.json",
-    "migration/inventory/S8_shared_parameter_source_inventory.json"
+    "migration/inventory/S8_shared_parameter_source_inventory.json",
+    "migration/inventory/Navisworks_source_inventory.json",
+    "migration/inventory/Revit_QA_preflight_source_inventory.json",
+    "migration/inventory/Revit_adjacent_interoperability_inventory.json",
+    "migration/inventory/Revit_annotations_tags_source_inventory.json",
+    "migration/inventory/Revit_families_modeling_hygiene_source_inventory.json",
+    "migration/inventory/Revit_phasing_design_options_source_inventory.json",
+    "migration/inventory/Revit_views_templates_graphics_source_inventory.json",
+    "migration/inventory/Revit_worksets_worksharing_source_inventory.json",
+    "migration/inventory/S8_classification_source_inventory.json",
+    "migration/inventory/S9_source_inventory.json",
+    "migration/S8/S8_asset_metadata_source_inventory.json"
   ],
   "metric_cautions": [
-    "Sample cross-reference only: five existing inventories, not exhaustive. Unreferenced does not mean missing.",
+    "Sixteen existing migration inventory JSON files cross-referenced; other object provenance, reviews, PRs and source meaning not yet exhaustively mapped. Unreferenced does not mean missing.",
     "Inventory ID reference is not semantic migration or approval.",
     "Source revisions and page bodies not inspected in bulk.",
     "Archived, restricted, attachments and other sites unverified.",
@@ -205,8 +216,10 @@
       "space_key": "BST",
       "page_id": "2228282",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/S9_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -353,8 +366,10 @@
       "space_key": "BST",
       "page_id": "2425221",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/S8_classification_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -385,8 +400,10 @@
       "space_key": "BST",
       "page_id": "2425330",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Revit_families_modeling_hygiene_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -649,8 +666,10 @@
       "space_key": "BST",
       "page_id": "2719840",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/S9_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -705,8 +724,10 @@
       "space_key": "BST",
       "page_id": "2785403",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/S8_classification_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -821,8 +842,10 @@
       "space_key": "BST",
       "page_id": "2883653",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/S8_classification_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -885,8 +908,10 @@
       "space_key": "BST",
       "page_id": "3014705",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Revit_worksets_worksharing_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1074,8 +1099,10 @@
       "space_key": "BST",
       "page_id": "4161550",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/S8/S8_asset_metadata_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1158,8 +1185,10 @@
       "space_key": "BST",
       "page_id": "4423719",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/S8_classification_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1176,16 +1205,20 @@
       "space_key": "BST",
       "page_id": "4489217",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Revit_families_modeling_hygiene_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
       "space_key": "BST",
       "page_id": "4489234",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/S9_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1193,7 +1226,8 @@
       "page_id": "4554771",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/S7/S7_source_inventory_round_001.json"
+        "migration/S7/S7_source_inventory_round_001.json",
+        "migration/S8/S8_asset_metadata_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1203,7 +1237,8 @@
       "page_id": "4554779",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/S9_inventor_source_inventory.json"
+        "migration/inventory/S9_inventor_source_inventory.json",
+        "migration/inventory/S9_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1335,7 +1370,8 @@
       "page_id": "5308417",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/S9_inventor_source_inventory.json"
+        "migration/inventory/S9_inventor_source_inventory.json",
+        "migration/inventory/S9_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1393,7 +1429,9 @@
       "page_id": "5799975",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_annotations_tags_source_inventory.json",
+        "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1475,7 +1513,8 @@
       "page_id": "6127632",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_QA_preflight_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1485,7 +1524,8 @@
       "page_id": "6127640",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/S9_inventor_source_inventory.json"
+        "migration/inventory/S9_inventor_source_inventory.json",
+        "migration/inventory/S9_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1495,7 +1535,8 @@
       "page_id": "6127650",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/S9_inventor_source_inventory.json"
+        "migration/inventory/S9_inventor_source_inventory.json",
+        "migration/inventory/S9_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1536,8 +1577,10 @@
       "space_key": "BST",
       "page_id": "6193165",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Revit_adjacent_interoperability_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1555,7 +1598,9 @@
       "page_id": "6193190",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_phasing_design_options_source_inventory.json",
+        "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1604,8 +1649,10 @@
       "space_key": "BST",
       "page_id": "6324279",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Navisworks_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1636,8 +1683,10 @@
       "space_key": "BST",
       "page_id": "6357042",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Revit_adjacent_interoperability_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1664,16 +1713,20 @@
       "space_key": "BST",
       "page_id": "6357084",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Navisworks_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
       "space_key": "BST",
       "page_id": "6357099",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Navisworks_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1731,7 +1784,8 @@
       "page_id": "6422564",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_QA_preflight_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -1830,8 +1884,10 @@
       "space_key": "BST",
       "page_id": "6684693",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Revit_adjacent_interoperability_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -1865,7 +1921,8 @@
       "page_id": "6750227",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/S9_inventor_source_inventory.json"
+        "migration/inventory/S9_inventor_source_inventory.json",
+        "migration/inventory/S9_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -2003,7 +2060,9 @@
       "page_id": "7241747",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/S9_inventor_source_inventory.json"
+        "migration/inventory/S9_inventor_source_inventory.json",
+        "migration/inventory/Revit_adjacent_interoperability_inventory.json",
+        "migration/inventory/S9_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -2013,7 +2072,9 @@
       "page_id": "7241762",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_phasing_design_options_source_inventory.json",
+        "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -2084,7 +2145,8 @@
       "page_id": "7340051",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_worksets_worksharing_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -2187,7 +2249,8 @@
       "page_id": "7503875",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -2333,7 +2396,8 @@
       "page_id": "7733249",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Revit_families_modeling_hygiene_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -2352,8 +2416,10 @@
       "space_key": "BST",
       "page_id": "7798793",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Revit_phasing_design_options_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -2378,8 +2444,10 @@
       "space_key": "BST",
       "page_id": "7864324",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Navisworks_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -2495,7 +2563,8 @@
       "page_id": "8093711",
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [
-        "migration/inventory/Revit_Appendix_E_source_inventory.json"
+        "migration/inventory/Revit_Appendix_E_source_inventory.json",
+        "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
@@ -2512,8 +2581,10 @@
       "space_key": "BST",
       "page_id": "8126475",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Navisworks_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -2536,8 +2607,10 @@
       "space_key": "BST",
       "page_id": "8159247",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Navisworks_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
@@ -2682,8 +2755,10 @@
       "space_key": "BST",
       "page_id": "10944513",
       "source_revision": "NOT_VERIFIED",
-      "current_main_inventory_paths": [],
-      "reconciliation_state": "not_yet_reconciled",
+      "current_main_inventory_paths": [
+        "migration/inventory/Navisworks_source_inventory.json"
+      ],
+      "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy"
     },
     {
