@@ -3817,7 +3817,19 @@
       "constitution/architecture/OPERATIONAL-PHASE-INFORMATION-GATE.md",
       "constitution/architecture/REASONING-STACK-ROUTING.md",
       "constitution/architecture/RELEASE-VERSION-GOVERNANCE.md",
-      "constitution/architecture/SECURITY-MINDED-INFORMATION-GATE.md"
+      "constitution/architecture/SECURITY-MINDED-INFORMATION-GATE.md",
+      "schemas/abstract-test.schema.json",
+      "schemas/base-object.schema.json",
+      "schemas/conformance-fixture.schema.json",
+      "schemas/conformance-result.schema.json",
+      "schemas/executable-test.schema.json",
+      "schemas/instruction.schema.json",
+      "schemas/interoperability-mapping.schema.json",
+      "schemas/registry.schema.json",
+      "schemas/role.schema.json",
+      "schemas/shared-parameter-registry.schema.json",
+      "schemas/standard.schema.json",
+      "schemas/workflow.schema.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
