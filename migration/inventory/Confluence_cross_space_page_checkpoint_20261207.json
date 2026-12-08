@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 11,
-    "any_reference_ids": 68
+    "additional_text_reference_ids": 33,
+    "any_reference_ids": 78
   },
   "retrieval_batches": {
     "BST": [
@@ -230,7 +230,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -414,7 +417,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -462,7 +468,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -470,7 +479,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -806,7 +818,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -856,7 +871,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -930,7 +948,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1071,7 +1092,10 @@
         "migration/inventory/S8_shared_parameter_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1360,7 +1384,10 @@
         "migration/inventory/S8_shared_parameter_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1547,7 +1574,10 @@
         "migration/inventory/S9_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1664,7 +1694,10 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1731,7 +1764,10 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1741,7 +1777,10 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2127,7 +2166,10 @@
         "migration/inventory/S8_shared_parameter_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2477,7 +2519,10 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2596,7 +2641,10 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2614,7 +2662,10 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2640,7 +2691,10 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2768,7 +2822,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2791,7 +2848,11 @@
         "migration/inventory/Navisworks_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2807,7 +2868,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2826,7 +2890,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "migration/review/Confluence_enrichment_harvest.md"
+      ]
     },
     {
       "space_key": "ZEN",
@@ -2873,7 +2940,17 @@
       "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
       "curation/REVIT-OBJECT-MIGRATION-ROUND-006.md",
       "curation/S7-OBJECT-MIGRATION-ROUND-001.md",
-      "curation/S8-ASSET-AND-REVIT-NAMING-CLOSURE-001.md"
+      "curation/S8-ASSET-AND-REVIT-NAMING-CLOSURE-001.md",
+      "curation/S9-INVENTOR-RECONCILIATION-ROUND-001.md",
+      "curation/STAR-T-GATE-INBOX-004-BEP.md",
+      "curation/STAR-T-GATE-INBOX-004-OPERATIONAL-SYNC-001.md",
+      "curation/STAR-T-GATE-INBOX-006-MIGRATION-RECONCILIATION.md",
+      "curation/STAR-T-GATE-INBOX-11-DISPOSITION-001.json",
+      "curation/STAR-T-GATE-INBOX-13-DISPOSITION-001.json",
+      "curation/STAR-T-GATE-INBOX-QUEUE-ROUND-001.md",
+      "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
+      "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
+      "migration/review/Confluence_enrichment_harvest.md"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
