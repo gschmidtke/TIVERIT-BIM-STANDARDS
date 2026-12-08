@@ -1,0 +1,177 @@
+{
+  "id": "MIG-G2-BSA-BST-LINEAGE-ROUND-002",
+  "type": "non_normative_source_lineage_review",
+  "status": "candidate_review_required",
+  "date": "2026-12-07",
+  "baseline": "gschmidtke/TIVERIT-BIM-STANDARDS/main@7628d282fb30e780051adafe936539832a7ae000",
+  "source_space": "BSA",
+  "confluence_source_body_reads": [
+    "BSA:13565963",
+    "BSA:13631512",
+    "BSA:14843905",
+    "BSA:14549001",
+    "BST:13631492",
+    "BST:5832715",
+    "BST:6815745",
+    "BST:6357009",
+    "BST:6553603"
+  ],
+  "lineage": [
+    {
+      "bsa_page_id": "14843905",
+      "relation": "explicit_source_references",
+      "bst_source_ids": [
+        "5832715",
+        "6815745",
+        "6357009",
+        "6553603"
+      ],
+      "meaning": "Onboarding guide explicitly cites BEP kernel, delivery core, output transforms and automation readme. Its interview/runtime descriptions are a derivative, not an independent canonical engine specification.",
+      "current_main_candidates": [
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json",
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
+      ],
+      "caveat": "Source kernel page 5832715 has an internal page identity assertion different from Confluence envelope; treat actual Confluence page ID as locator and flag embedded ID for reconciliation. No runtime proof."
+    },
+    {
+      "bsa_page_id": "13565963",
+      "relation": "historical_provenance_register",
+      "bst_source_ids": [
+        "13631492"
+      ],
+      "meaning": "Migration notes map platform architecture from BST to BSA and describe copy/neutralize; secondary lineage evidence, not a final GitHub migration outcome.",
+      "current_main_candidates": [
+        "migration/MIGRATION-RECONCILIATION-REGISTER-001.json",
+        "GOVERNANCE.md"
+      ],
+      "caveat": "BSA release/source authority language is historical and cannot displace GitHub governance."
+    },
+    {
+      "bsa_page_id": "13631512",
+      "relation": "historical_preview_inventory",
+      "bst_source_ids": [
+        "13631492"
+      ],
+      "meaning": "Preview inventory references same BST platform architecture and categories; category counts are source catalog groups, not distinct unique requirements nor current migration percentages.",
+      "current_main_candidates": [
+        "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
+      ],
+      "caveat": "Preview states are not verified against current main."
+    },
+    {
+      "bsa_page_id": "14549001",
+      "relation": "thematic_platform_derivative_potential",
+      "bst_source_ids": [
+        "13631492"
+      ],
+      "meaning": "Core Assets conceptually overlaps BST platform architecture: company-profile-driven standards, role templates, data paths and BEP engine. Explicit direct origin link not found on this BSA page; relationship is a CANDIDATE semantic resemblance, not a proven page-to-page copy.",
+      "current_main_candidates": [
+        "registries/roles/REG-ROLE-001.json",
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "registries/system-routing/TIVERIT-SYSTEM-ROUTING-001.json"
+      ],
+      "caveat": "Target generator, company profile and tenant-isolation implementation not independently demonstrated."
+    }
+  ],
+  "bst_source_findings": [
+    {
+      "page_id": "5832715",
+      "theme": "BEP single-question kernel",
+      "finding": "Source specifies conditional security expansion, merge/session behavior and a versioned engine model; current main has gap-driven procedural workflow, but exact source-era paths, model behaviors and executable runtime claims are not interchangeable.",
+      "disposition_candidate": "partially_migrated",
+      "implementation_owner": "BEP engine / product implementation",
+      "semantic_review_needed": "Authority-safe conflict handling, session provenance, security rules and supported runtime paths."
+    },
+    {
+      "page_id": "6815745",
+      "theme": "BEP delivery core",
+      "finding": "Source defines collection-builder object types, delivery data paths, transforms and validation/output blocks. Current main captures enterprise/project-data semantics and delivery planning but runnable typed transform/builders not demonstrated.",
+      "disposition_candidate": "partially_migrated",
+      "implementation_owner": "BEP engine / standards",
+      "semantic_review_needed": "Per-source collection/schema meaning versus current project-state targets; implementation status separately tracked."
+    },
+    {
+      "page_id": "6357009",
+      "theme": "BEP output transforms",
+      "finding": "Source specifies output transforms and blocks; existing Standards workflow describes outputs, but full executable output transformation and source-role mappings unverified.",
+      "disposition_candidate": "partially_migrated",
+      "implementation_owner": "BEP generator",
+      "semantic_review_needed": "Map each output/transform to current object, exclude former-employer-specific blocks from universal canon unless separately authorized."
+    },
+    {
+      "page_id": "6553603",
+      "theme": "BEP automation readme",
+      "finding": "Source describes chat simulation and source-era runtime, with open TODOs; present guide carries a governed BEP interview use path, not proof that code executes.",
+      "disposition_candidate": "merged_into_other_object",
+      "implementation_owner": "Standards consumption / runtime",
+      "semantic_review_needed": "Distinguish how-to source meaning captured in guide from TODOs that belong in product backlog."
+    },
+    {
+      "page_id": "13631492",
+      "theme": "Company-agnostic platform architecture",
+      "finding": "BST root is explicitly referenced by BSA migration preview/provenance pages; target company-profile-based multi-tenant platform architecture is proposed rather than evidenced as shipped.",
+      "disposition_candidate": "partially_migrated",
+      "implementation_owner": "Standards vs product architecture decision",
+      "semantic_review_needed": "Determine whether source meaning belongs to governed Standards framework, BEP engine or separate product implementation; avoid duplicating generic roles."
+    }
+  ],
+  "source_access": {
+    "full_bodies_read": [
+      "BSA:13565963",
+      "BSA:13631512",
+      "BSA:14843905",
+      "BSA:14549001",
+      "BST:13631492",
+      "BST:5832715",
+      "BST:6815745",
+      "BST:6357009",
+      "BST:6553603"
+    ],
+    "indexed_but_body_read_failed": [
+      "BSA:14156068",
+      "BSA:14156055"
+    ],
+    "error": "404 upon repeated direct read; retain unresolved_source; no assumptions about body."
+  },
+  "open_pr_overlap": [
+    {
+      "pr": 36,
+      "status": "open",
+      "theme": "ISO edition/impact; do not create duplicate ISO provenance authority"
+    },
+    {
+      "pr": 40,
+      "status": "open",
+      "theme": "Sheet numbering authority-first rules; do not reimplement S7 syntax"
+    },
+    {
+      "pr": 43,
+      "status": "open",
+      "theme": "Revit template lifecycle"
+    },
+    {
+      "pr": 44,
+      "status": "open",
+      "theme": "Level/grid/reference fields"
+    },
+    {
+      "pr": 45,
+      "status": "open",
+      "theme": "Documentation/export control"
+    },
+    {
+      "pr": 46,
+      "status": "open",
+      "theme": "Candidate intake; reconsider new curation infrastructure"
+    }
+  ],
+  "risks": [
+    "Source kernel 5832715 embeds inconsistent page identity; needs human/Confluence provenance review before copying metadata.",
+    "BSA describes module_last_wins style conflict handling inconsistent with explicit evidence/authority-first current workflow if used unconditionally.",
+    "Project-specific/former employer examples and licensed ISO text cannot be promoted to public universal Standard.",
+    "Open PR heads have not been semantically diff-reviewed and may contain proposed fixes absent main.",
+    "This source lineage is not full semantic conformance or a claim that any BSA page is final migrated."
+  ],
+  "next": "Map five BST source page IDs into existing 323-page G1 index, preserve provisional G2 candidate status; proceed with safe page-by-page source meaning and target object checks."
+}

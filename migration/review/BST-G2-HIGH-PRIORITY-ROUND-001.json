@@ -1,0 +1,59 @@
+{
+  "id": "MIG-BST-G2-PRIORITY-ROUND-001",
+  "type": "non_normative_migration_semantic_reconciliation",
+  "status": "candidate_review_required",
+  "source_space": "BST",
+  "evaluated_against": "gschmidtke/TIVERIT-BIM-STANDARDS/main@7628d282fb30e780051adafe936539832a7ae000",
+  "method": "live Confluence body read and counterpart current-main file comparisons; provisional candidate dispositions",
+  "entries": [
+    {
+      "page_id": "14090241",
+      "proposed_disposition": "partially_migrated",
+      "meaning": "BEP interview punch list: durable modular intake and software capture already represented structurally; end-to-end runnable generator, source-era builders and test evidence unverified, distinct from whether source meanings were captured.",
+      "matches": [
+        "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json",
+        "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json"
+      ],
+      "unresolved": "Confirm source page module/transform meaning versus runtime implementation; no simulated full BEP run counted as evidence. Preserve source-runtime defect as implementation, not a normative requirement.",
+      "review_state": "candidate_no_independent_acceptance",
+      "source_version": "1 (live page envelope)",
+      "not_normative": true
+    },
+    {
+      "page_id": "6357066",
+      "proposed_disposition": "partially_migrated",
+      "meaning": "S7 sheet/titleblock doctrine has migration candidate and L6 implementation; proposed numbering/series and titleblock family identities are deliberately not authorized enterprise values.",
+      "matches": [
+        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
+        "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-TITLEBLOCK-001.json"
+      ],
+      "unresolved": "Source code patterns have TODO placeholders and project-specific authority; record deliberate nonpromotion and ascertain actual template/approved rule evidence.",
+      "review_state": "candidate_no_independent_acceptance",
+      "source_version": "1 (live page envelope)",
+      "not_normative": true
+    },
+    {
+      "page_id": "7241788",
+      "proposed_disposition": "partially_migrated",
+      "meaning": "S8 shared-parameter identity and schema governance represented, but first-citizen source page uses ten '(from CSV)' placeholders rather than actual GUIDs; no valid identity can be invented.",
+      "matches": [
+        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json",
+        "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
+        "migration/inventory/S8_shared_parameter_source_inventory.json"
+      ],
+      "unresolved": "Original authorized v3 CSV/shared-parameter TXT or approved template source, exact GUID/type/binding; verify permitted reuse before any production promotion.",
+      "review_state": "candidate_no_independent_acceptance",
+      "source_version": "1 (live page envelope)",
+      "not_normative": true
+    }
+  ],
+  "notes": [
+    "Partial means structure captured but source-values/implementation questions remain; not proof that all these are unresolved migration gaps.",
+    "Runtime code readiness and real source meaning coverage are separate outcomes.",
+    "No change to governed Standards, authority or cutover."
+  ],
+  "next": "Locate authorized source CSV/parameter truth, rule/template decision, and reconcile BEP runtime versus workflow in existing issue/PR state."
+}
