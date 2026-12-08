@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 107,
-    "any_reference_ids": 118
+    "additional_text_reference_ids": 110,
+    "any_reference_ids": 121
   },
   "retrieval_batches": {
     "BST": [
@@ -237,7 +237,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Confluence_enrichment_harvest.md"
+        "migration/review/Confluence_enrichment_harvest.md",
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json"
       ]
     },
     {
@@ -562,7 +563,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S4_migration_review.md"
+        "migration/review/S4_migration_review.md",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
       ]
     },
     {
@@ -724,7 +726,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S4_migration_review.md"
+        "migration/review/S4_migration_review.md",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
       ]
     },
     {
@@ -1048,7 +1051,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1362,7 +1368,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S7_S2_S8_crosscheck.json"
+        "migration/review/S7_S2_S8_crosscheck.json",
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACCEPTANCE-STATUS-LINK-EP001.json"
       ]
     },
     {
@@ -1404,7 +1411,9 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_configuration_asset_resolution.json",
-        "migration/review/S4_migration_review.md"
+        "migration/review/S4_migration_review.md",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-FAMILY-NAMING-001.json",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
       ]
     },
     {
@@ -1455,7 +1464,9 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S4_migration_review.md"
+        "migration/review/S4_migration_review.md",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-MODEL-BREAKDOWN-001.json"
       ]
     },
     {
@@ -1496,7 +1507,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -1514,7 +1528,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S7_S2_S8_crosscheck.json"
+        "migration/review/S7_S2_S8_crosscheck.json",
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-MILESTONE-VS-EXCHANGE-EP001.json"
       ]
     },
     {
@@ -2140,7 +2155,8 @@
       "additional_evidence_paths": [
         "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
         "migration/review/Revit_Appendix_E_extraction_review.md",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-FAMILY-NAMING-001.json"
       ]
     },
     {
@@ -2272,7 +2288,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S7_S2_S8_crosscheck.json"
+        "migration/review/S7_S2_S8_crosscheck.json",
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-RECORDS-001.json"
       ]
     },
     {
@@ -2404,7 +2421,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "standards/S6-collaboration-linking-shared-coordinates/BIM-STD-CF-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2441,7 +2461,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
       ]
     },
     {
@@ -2918,7 +2939,8 @@
       "reconciliation_state": "inventory_referenced_not_verified",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S7_S2_S8_crosscheck.json"
+        "migration/review/S7_S2_S8_crosscheck.json",
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-EXCHANGE-001.json"
       ]
     },
     {
@@ -2986,7 +3008,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
-        "migration/review/Navisworks_object_reconciliation.md"
+        "migration/review/Navisworks_object_reconciliation.md",
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-NAVISWORKS-PROJECT-SETUP-001.json"
       ]
     },
     {
@@ -3204,7 +3227,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
       ]
     },
     {
@@ -3352,7 +3376,17 @@
       "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-PIR-001.json",
       "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-SEL-GOV-001.json",
       "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-TIDP-001.json",
-      "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json"
+      "standards/S3-production-environment/TIVERIT-BIM-STD-S3-PROD-EP001.json",
+      "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-FAMILY-NAMING-001.json",
+      "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
+      "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-MODEL-BREAKDOWN-001.json",
+      "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-EXCHANGE-001.json",
+      "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-RECORDS-001.json",
+      "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACCEPTANCE-STATUS-LINK-EP001.json",
+      "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json",
+      "standards/S5-coordination/TIVERIT-BIM-STD-S5-MILESTONE-VS-EXCHANGE-EP001.json",
+      "standards/S5-coordination/TIVERIT-BIM-STD-S5-NAVISWORKS-PROJECT-SETUP-001.json",
+      "standards/S6-collaboration-linking-shared-coordinates/BIM-STD-CF-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
