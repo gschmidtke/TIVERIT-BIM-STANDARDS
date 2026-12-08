@@ -2390,7 +2390,17 @@
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "inbox/detail-annotation-2026-11-05/PROPOSAL.md"
       ],
-      "reference_state": "page_id_occurrence_found_semantics_unverified"
+      "reference_state": "page_id_occurrence_found_semantics_unverified",
+      "g2_candidate": {
+        "review_record": "migration/review/BST-G2-HIGH-PRIORITY-ROUND-001.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [
+          "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
+          "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
+          "instructions/revit/TIVERIT-BIM-INS-REVIT-TITLEBLOCK-001.json"
+        ]
+      }
     },
     {
       "space_key": "BST",
@@ -2979,7 +2989,17 @@
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-BIM-STANDARDS-MGR-001.json"
       ],
-      "reference_state": "page_id_occurrence_found_semantics_unverified"
+      "reference_state": "page_id_occurrence_found_semantics_unverified",
+      "g2_candidate": {
+        "review_record": "migration/review/BST-G2-HIGH-PRIORITY-ROUND-001.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [
+          "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json",
+          "migration/curation/S8-SHARED-PARAMETER-MIGRATION-001.md",
+          "migration/inventory/S8_shared_parameter_source_inventory.json"
+        ]
+      }
     },
     {
       "space_key": "BST",
@@ -3984,7 +4004,18 @@
         "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ],
-      "reference_state": "page_id_occurrence_found_semantics_unverified"
+      "reference_state": "page_id_occurrence_found_semantics_unverified",
+      "g2_candidate": {
+        "review_record": "migration/review/BST-G2-HIGH-PRIORITY-ROUND-001.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [
+          "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
+          "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+          "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json",
+          "conformance/abstract/BEP/ATS-BEP-INTERVIEW-COMPLETENESS-001.json"
+        ]
+      }
     },
     {
       "space_key": "BST",
@@ -4357,11 +4388,16 @@
     "next": "G2 source meaning and successor/lineage reconciliation with page-level dispositions, prioritize BSA, S7/S8, BEP and IDs with no direct references"
   },
   "g2_progress": {
-    "reviewed_candidate_rows": 13,
-    "spaces": [
-      "BSA"
+    "reviewed_candidate_rows": 16,
+    "space_breakdown": {
+      "BSA": 13,
+      "BST": 3,
+      "ZEN": 0
+    },
+    "review_records": [
+      "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+      "migration/review/BST-G2-HIGH-PRIORITY-ROUND-001.json"
     ],
-    "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
     "owner_approval": false,
     "independent_review": false,
     "meaning_completion": false
