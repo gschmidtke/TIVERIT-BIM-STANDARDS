@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 128,
-    "any_reference_ids": 135
+    "additional_text_reference_ids": 129,
+    "any_reference_ids": 136
   },
   "retrieval_batches": {
     "BST": [
@@ -437,7 +437,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
-        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json"
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-LOD-LOI-001.json",
+        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
       ]
     },
     {
@@ -735,7 +736,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S4_migration_review.md",
-        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
       ]
     },
     {
@@ -1127,7 +1129,8 @@
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
         "migration/review/S7_migration_review.md",
-        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json"
+        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json",
+        "registries/delivery-states/TIVERIT-S7-DELIVERY-STATES-001.json"
       ]
     },
     {
@@ -1138,7 +1141,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S2_S8_crosscheck.json"
+        "migration/review/S2_S8_crosscheck.json",
+        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
       ]
     },
     {
@@ -1150,7 +1154,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
-        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-PIR-001.json"
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-PIR-001.json",
+        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
       ]
     },
     {
@@ -1173,7 +1178,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
-        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-AIR-001.json"
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-AIR-001.json",
+        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
       ]
     },
     {
@@ -1185,7 +1191,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S2_S8_crosscheck.json",
-        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-SEL-GOV-001.json"
+        "standards/S2-information-requirements/TIVERIT-BIM-STD-S2-SEL-GOV-001.json",
+        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json"
       ]
     },
     {
@@ -1332,7 +1339,8 @@
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
         "migration/review/S7_migration_review.md",
-        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json"
+        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json",
+        "registries/deliverables/TIVERIT-S7-EXCHANGE-DELIVERABLE-FIELDS-001.json"
       ]
     },
     {
@@ -1388,7 +1396,8 @@
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACCEPTANCE-STATUS-LINK-EP001.json",
-        "registries/cde/TIVERIT-S3-CDE-STATES-001.json"
+        "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
+        "registries/delivery-states/TIVERIT-S7-DELIVERY-STATES-001.json"
       ]
     },
     {
@@ -1462,7 +1471,9 @@
         "migration/review/S7_S2_S8_crosscheck.json",
         "migration/review/S7_migration_review.md",
         "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SUBMISSION-DELIVERABLES-HANDOVER-EP001.json",
-        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
+        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
+        "registries/deliverables/TIVERIT-S7-ASSET-LIFECYCLE-SCHEMA-FIELDS-001.json",
+        "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json"
       ]
     },
     {
@@ -1562,7 +1573,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/links/TIVERIT-S6-LINK-REGISTRY-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2033,7 +2047,8 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
-        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json"
+        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
       ]
     },
     {
@@ -2048,7 +2063,8 @@
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
-        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
+        "registries/deliverables/TIVERIT-S7-NAVISWORKS-OUTPUT-TYPES-001.json"
       ]
     },
     {
@@ -2062,7 +2078,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
-        "migration/review/Navisworks_object_reconciliation.md"
+        "migration/review/Navisworks_object_reconciliation.md",
+        "registries/deliverables/TIVERIT-S7-NAVISWORKS-OUTPUT-TYPES-001.json"
       ]
     },
     {
@@ -2218,7 +2235,8 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-FAMILY-NAMING-001.json",
-        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json"
+        "standards/S7-submission-deliverables/TIVERIT-BIM-STD-S7-SHEET-TITLEBLOCK-DOCUMENTATION-001.json",
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
       ]
     },
     {
@@ -2273,7 +2291,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/Revit_Appendix_E_extraction_review.md",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-LEVELS-GRIDS-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-LEVELS-GRIDS-001.json",
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
       ]
     },
     {
@@ -2360,7 +2379,8 @@
         "migration/review/S7_S2_S8_crosscheck.json",
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-RECORDS-001.json",
         "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
-        "registries/cde/TIVERIT-S3-RECORDS-RETENTION-001.json"
+        "registries/cde/TIVERIT-S3-RECORDS-RETENTION-001.json",
+        "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json"
       ]
     },
     {
@@ -2483,7 +2503,8 @@
         "migration/review/Revit_Appendix_E_extraction_review.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
-        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json"
+        "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json"
       ]
     },
     {
@@ -2547,7 +2568,9 @@
       "additional_evidence_paths": [
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
         "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
-        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
       ]
     },
     {
@@ -2835,7 +2858,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
-        "registries/cde/TIVERIT-S3-FOLDER-ARCHITECTURE-001.json"
+        "registries/cde/TIVERIT-S3-FOLDER-ARCHITECTURE-001.json",
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
       ]
     },
     {
@@ -2950,7 +2974,9 @@
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
-        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
+        "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json",
+        "registries/deliverables/TIVERIT-S7-NAVISWORKS-OUTPUT-TYPES-001.json"
       ]
     },
     {
@@ -3041,7 +3067,9 @@
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-EXCHANGE-001.json",
-        "registries/cde/TIVERIT-S3-CDE-STATES-001.json"
+        "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
+        "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json",
+        "registries/delivery-states/TIVERIT-S7-DELIVERY-STATES-001.json"
       ]
     },
     {
@@ -3138,7 +3166,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Shared_Parameters_role_crosscheck.json"
+        "migration/review/Shared_Parameters_role_crosscheck.json",
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
       ]
     },
     {
@@ -3341,7 +3370,10 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAMING-001.json",
-        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json"
+        "standards/S4-model-identity-naming/TIVERIT-BIM-STD-S4-IDENTITY-NAMING-EP001.json",
+        "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json",
+        "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
+        "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
       ]
     },
     {
@@ -3539,7 +3571,18 @@
       "registries/classification/TIVERIT-S8-CLASSIFICATION-SYSTEM-FIELDS-001.json",
       "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json",
       "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json",
-      "registries/coordination/TIVERIT-S5-NAVISWORKS-CLASH-MATRIX-FIELDS-001.json"
+      "registries/coordination/TIVERIT-S5-NAVISWORKS-CLASH-MATRIX-FIELDS-001.json",
+      "registries/deliverables/TIVERIT-S7-ASSET-LIFECYCLE-SCHEMA-FIELDS-001.json",
+      "registries/deliverables/TIVERIT-S7-DELIVERABLE-TYPES-001.json",
+      "registries/deliverables/TIVERIT-S7-EXCHANGE-DELIVERABLE-FIELDS-001.json",
+      "registries/deliverables/TIVERIT-S7-NAVISWORKS-OUTPUT-TYPES-001.json",
+      "registries/delivery-states/TIVERIT-S7-DELIVERY-STATES-001.json",
+      "registries/external-standards/TIVERIT-EXTERNAL-STANDARDS-REGISTRY-001.json",
+      "registries/external-standards/TIVERIT-ISO19650-ALIGNMENT-MAP-001.json",
+      "registries/information-requirements/TIVERIT-S2-REQUIREMENT-TYPES-001.json",
+      "registries/links/TIVERIT-S6-LINK-REGISTRY-001.json",
+      "registries/naming/TIVERIT-S4-CONTROLLED-VOCABULARIES-001.json",
+      "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
