@@ -1306,7 +1306,8 @@
         "migration/review/S8_shared_parameters_crosscheck.json",
         "registries/asset-data/TIVERIT-S8-ASSET-CARRIER-MAPPING-FIELDS-001.json",
         "registries/asset-data/TIVERIT-S8-ASSET-FIELD-DEFINITION-FIELDS-001.json",
-        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
+        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
+        "conformance/abstract/S8/ATS-S8-ASSET-FIELD-TRACEABILITY-001.json"
       ]
     },
     {
@@ -3780,7 +3781,19 @@
       "conformance/abstract/S5/ATS-S5-NAVISWORKS-FEDERATION-INTEGRITY-001.json",
       "conformance/abstract/S5/ATS-S5-NAVISWORKS-TEMP-TRANSFORM-001.json",
       "conformance/abstract/S6/ATS-REVIT-DATUM-001.json",
-      "conformance/abstract/S6/ATS-REVIT-WORKSET-001.json"
+      "conformance/abstract/S6/ATS-REVIT-WORKSET-001.json",
+      "conformance/abstract/S6/ATS-REVIT-WORKSHARING-SESSION-001.json",
+      "conformance/abstract/S6/ATS-S6-COORD-003.json",
+      "conformance/abstract/S6/ATS-S6-COORD-004.json",
+      "conformance/abstract/S6/ATS-S6-LINK-002.json",
+      "conformance/abstract/S7/ATS-S7-EXCHANGE-DECLARATION-001.json",
+      "conformance/abstract/S7/ATS-S7-HANDOVER-SCHEMA-REFERENCE-001.json",
+      "conformance/abstract/S8/ATS-REVIT-PARAM-BINDING-001.json",
+      "conformance/abstract/S8/ATS-REVIT-TAG-PARAMETER-MAPPING-001.json",
+      "conformance/abstract/S8/ATS-S8-ASSET-FIELD-TRACEABILITY-001.json",
+      "conformance/abstract/S8/ATS-S8-PARAM-004.json",
+      "conformance/abstract/S8/ATS-S8-PARAM-006.json",
+      "conformance/abstract/S8/ATS-S8-PARAM-DEPRECATION-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
