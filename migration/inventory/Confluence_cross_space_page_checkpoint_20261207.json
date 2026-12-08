@@ -2560,7 +2560,8 @@
         "registries/naming/TIVERIT-S4-NAMING-SYNTAXES-001.json",
         "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
         "registries/revit/TIVERIT-S4-REVIT-VIEW-PURPOSE-FIELDS-001.json",
-        "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json"
+        "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json",
+        "conformance/abstract/S4/ATS-REVIT-PHASING-001.json"
       ]
     },
     {
@@ -3020,7 +3021,8 @@
         "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
         "migration/review/Revit_configuration_asset_resolution.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-VIEWS-001.json",
-        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json"
+        "registries/revit/TIVERIT-S4-REVIT-PHASE-OPTION-CONTROL-FIELDS-001.json",
+        "conformance/abstract/S4/ATS-REVIT-PHASING-001.json"
       ]
     },
     {
@@ -3237,7 +3239,9 @@
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
         "standards/S5-coordination/TIVERIT-BIM-STD-S5-NAVISWORKS-PROJECT-SETUP-001.json",
-        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
+        "conformance/abstract/S5/ATS-S5-NAVISWORKS-FEDERATION-INTEGRITY-001.json",
+        "conformance/abstract/S5/ATS-S5-NAVISWORKS-TEMP-TRANSFORM-001.json"
       ]
     },
     {
@@ -3475,7 +3479,9 @@
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Confluence_enrichment_harvest.md",
         "migration/review/Navisworks_object_reconciliation.md",
-        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
+        "conformance/abstract/S5/ATS-S5-NAVISWORKS-FEDERATION-INTEGRITY-001.json",
+        "conformance/abstract/S5/ATS-S5-NAVISWORKS-TEMP-TRANSFORM-001.json"
       ]
     },
     {
@@ -3762,7 +3768,19 @@
       "conformance/abstract/S4/ATS-REVIT-DESIGN-OPTIONS-001.json",
       "conformance/abstract/S4/ATS-REVIT-FAMILY-CONTENT-001.json",
       "conformance/abstract/S4/ATS-REVIT-GRAPHICS-CONTROL-001.json",
-      "conformance/abstract/S4/ATS-REVIT-MODEL-FILE-NAMING-001.json"
+      "conformance/abstract/S4/ATS-REVIT-MODEL-FILE-NAMING-001.json",
+      "conformance/abstract/S4/ATS-REVIT-MODELING-CONSTRUCT-001.json",
+      "conformance/abstract/S4/ATS-REVIT-NAMING-001.json",
+      "conformance/abstract/S4/ATS-REVIT-PHASING-001.json",
+      "conformance/abstract/S4/ATS-REVIT-VIEW-TEMPLATE-001.json",
+      "conformance/abstract/S4/ATS-S4-IDENTITY-009.json",
+      "conformance/abstract/S4/ATS-S4-IDENTITY-011.json",
+      "conformance/abstract/S5/ATS-REVIT-PREFLIGHT-EVIDENCE-001.json",
+      "conformance/abstract/S5/ATS-REVIT-PREISSUE-STYLE-QA-001.json",
+      "conformance/abstract/S5/ATS-S5-NAVISWORKS-FEDERATION-INTEGRITY-001.json",
+      "conformance/abstract/S5/ATS-S5-NAVISWORKS-TEMP-TRANSFORM-001.json",
+      "conformance/abstract/S6/ATS-REVIT-DATUM-001.json",
+      "conformance/abstract/S6/ATS-REVIT-WORKSET-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
