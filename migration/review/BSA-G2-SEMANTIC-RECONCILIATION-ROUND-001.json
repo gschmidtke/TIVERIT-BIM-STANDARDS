@@ -1,0 +1,183 @@
+{
+  "id": "MIG-BSA-G2-SEMANTIC-ROUND-001",
+  "type": "non_normative_migration_semantic_reconciliation",
+  "status": "candidate_review_required",
+  "source_space": "BSA",
+  "evaluated_against": "gschmidtke/TIVERIT-BIM-STANDARDS/main@7628d282fb30e780051adafe936539832a7ae000",
+  "source_access": "12 bodies read or previously available; two read failed in this round; 13 indexed BSA pages",
+  "method": "live Confluence content compared with current-main selected governed objects, reviews and authority contracts; provisional dispositions not normative decisions",
+  "purpose": "Identify unique potentially valuable meanings, historical derivatives, and authority/implementation gaps before G2 curation",
+  "counts": {
+    "source_evidence_only": 5,
+    "partially_migrated": 3,
+    "intentionally_not_promoted": 2,
+    "unresolved_source": 3
+  },
+  "rows": [
+    {
+      "page_id": "39583745",
+      "source_version_verified": false,
+      "proposed_disposition": "source_evidence_only",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Historical platform audit: tests proposed gaps in retrieval, provenance, BEP module readiness and ISO edition tracking; not proof that current main lacks them.",
+      "current_main_candidate_paths": [
+        "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
+        "constitution/architecture/EXTERNAL-STANDARDS-GOVERNANCE.md"
+      ],
+      "limitations": "Audit issue hypotheses must be re-tested against current source; no standalone normative promotion.",
+      "next_check": "review_current_controls"
+    },
+    {
+      "page_id": "14843905",
+      "source_version_verified": false,
+      "proposed_disposition": "partially_migrated",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Onboarding→standards→BEP pipeline and conditional interview/security behavior overlap existing workflow; source-era module_last_wins and unsupported runtime claims must not be treated as current behavior.",
+      "current_main_candidate_paths": [
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md",
+        "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json"
+      ],
+      "limitations": "Source specific conflict merge behavior diverges from current evidence-first conflict handling; verify runtime/output contracts separately.",
+      "next_check": "verify_runtime_claims"
+    },
+    {
+      "page_id": "14680065",
+      "source_version_verified": false,
+      "proposed_disposition": "source_evidence_only",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Draft platform vision and promises of generated company-specific compliant outputs; retain as purpose history not delivered feature or compliance evidence.",
+      "current_main_candidate_paths": [
+        "GOVERNANCE.md",
+        "guides/bep/BEP-ASSEMBLY-MAP.md"
+      ],
+      "limitations": "Claims of compliance, multi-tenancy and instant generation unsupported by this source alone.",
+      "next_check": "no_public_performance_claim"
+    },
+    {
+      "page_id": "14549001",
+      "source_version_verified": false,
+      "proposed_disposition": "partially_migrated",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Profile/schema parameterization, neutral roles, data-path provenance and generation architecture are partially represented through governed role, project and BEP assets; complete generator and tenant profile semantics not verified.",
+      "current_main_candidate_paths": [
+        "registries/roles/REG-ROLE-001.json",
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "registries/system-routing/TIVERIT-SYSTEM-ROUTING-001.json"
+      ],
+      "limitations": "Do not claim entire proposed company-agnostic platform implemented; ISO mappings require verified edition and applicability.",
+      "next_check": "inspect_profile_output_contract"
+    },
+    {
+      "page_id": "14548993",
+      "source_version_verified": false,
+      "proposed_disposition": "source_evidence_only",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Old BSA-space creation/migration proposal and content lineage; does not confer current authoritative source-of-truth or authorize bulk-copy.",
+      "current_main_candidate_paths": [
+        "GOVERNANCE.md",
+        "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
+      ],
+      "limitations": "Older BSA governance intention not Owner-approved current cutover.",
+      "next_check": "trace_source_lineage"
+    },
+    {
+      "page_id": "14516227",
+      "source_version_verified": false,
+      "proposed_disposition": "partially_migrated",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Quick-start description has overlap with governed BEP intake route; 'under 60 minutes', multi-tenant generation and final compliance are not validated runtime results.",
+      "current_main_candidate_paths": [
+        "guides/bep/BEP-INTERVIEW-PROTOCOL.md",
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+      ],
+      "limitations": "Retain reusable onboarding intent; timing and deployment claims unverified.",
+      "next_check": "validate_sample_interview_path"
+    },
+    {
+      "page_id": "14156081",
+      "source_version_verified": false,
+      "proposed_disposition": "intentionally_not_promoted",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Generic meeting-notes scaffold without unique BIM requirements.",
+      "current_main_candidate_paths": [],
+      "limitations": "Treat as generic office template; not S1-S9 authority.",
+      "next_check": "none"
+    },
+    {
+      "page_id": "14156068",
+      "source_version_verified": false,
+      "proposed_disposition": "unresolved_source",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Searchable page, but full body retrieval failed (404 during direct read).",
+      "current_main_candidate_paths": [],
+      "limitations": "Do not infer contents or migrate unseen template.",
+      "next_check": "retry_or_capture_access"
+    },
+    {
+      "page_id": "14156055",
+      "source_version_verified": false,
+      "proposed_disposition": "unresolved_source",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Searchable page, but full body retrieval failed (404 during direct read).",
+      "current_main_candidate_paths": [],
+      "limitations": "Do not infer contents or migrate unseen template.",
+      "next_check": "retry_or_capture_access"
+    },
+    {
+      "page_id": "14156041",
+      "source_version_verified": false,
+      "proposed_disposition": "intentionally_not_promoted",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Placeholder space overview without substantive standards or engine content.",
+      "current_main_candidate_paths": [],
+      "limitations": "No governed BIM object required.",
+      "next_check": "none"
+    },
+    {
+      "page_id": "13631512",
+      "source_version_verified": false,
+      "proposed_disposition": "source_evidence_only",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Historical BST→BSA preview catalog, source categories and migration intentions; useful as secondary index, not migration completeness metric.",
+      "current_main_candidate_paths": [
+        "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
+      ],
+      "limitations": "Its status values are not evidence of current-main migration completion; preserve source derivation.",
+      "next_check": "dedupe_bst_origin"
+    },
+    {
+      "page_id": "13631502",
+      "source_version_verified": false,
+      "proposed_disposition": "unresolved_source",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Historical release/source authority model contains competing BSA-as-system-of-record language; current Standards GOVERNANCE.md retains Confluence authority pending explicit cutover.",
+      "current_main_candidate_paths": [
+        "GOVERNANCE.md",
+        "constitution/architecture/RELEASE-VERSION-GOVERNANCE.md"
+      ],
+      "limitations": "Conflict must be routed to authorized Owner if intended to supersede current model. Do not silently adopt.",
+      "next_check": "authority_decision_if_material"
+    },
+    {
+      "page_id": "13565963",
+      "source_version_verified": false,
+      "proposed_disposition": "source_evidence_only",
+      "review_state": "curator_candidate_pending_independent_review",
+      "meaning_assessment": "Historical BST→BSA provenance ledger with linked origins; use as secondary lineage evidence, not an independent origin or current source authority.",
+      "current_main_candidate_paths": [
+        "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
+      ],
+      "limitations": "Trace original BST page IDs and successors before counting distinct meaning.",
+      "next_check": "dedupe_bst_origin"
+    }
+  ],
+  "limitations": [
+    "Source URL/metadata held in private Confluence; public file records numeric IDs and interpretation only, no raw bodies.",
+    "BSA is largely derivative of BST and may include historical product intent; source authority not inherited.",
+    "This does not certify complete source-to-target semantic equivalence or runtime capability.",
+    "No new normative ISO claim or policy accepted.",
+    "Other domains and inaccessible/archived source remain open."
+  ],
+  "next": "Retry inaccessible BSA template reads, trace original BST lineage and profile/generator outputs, then prioritize BST BEP/S7/S8 G2."
+}
