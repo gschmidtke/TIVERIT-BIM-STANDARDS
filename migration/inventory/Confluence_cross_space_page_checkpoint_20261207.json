@@ -1254,7 +1254,8 @@
         "migration/review/Shared_Parameters_role_crosscheck.json",
         "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
         "workflows/TIVERIT-SP-REGISTRY-001.json",
-        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json"
+        "registries/parameters/TIVERIT-BIM-STD-S8-SP-REG-001.json",
+        "registries/semantic-domains/TIVERIT-S8-SEMANTIC-DOMAINS-001.json"
       ]
     },
     {
@@ -1492,7 +1493,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
-        "migration/review/S1_S9_gap_reconciliation.json"
+        "migration/review/S1_S9_gap_reconciliation.json",
+        "registries/tool-authority/REG-S9-TOOL-AUTHORITY-001.json"
       ]
     },
     {
@@ -1950,7 +1952,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-TECHNICAL-DIRECTOR-TECH-001.json"
       ]
     },
     {
@@ -2289,7 +2292,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-PROJECT-BIM-COORDINATOR-001.json"
       ]
     },
     {
@@ -2938,7 +2942,9 @@
       "additional_evidence_paths": [
         "migration/review/S1_S9_curator_migration_proposal.md",
         "migration/review/S1_S9_gap_reconciliation.json",
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-QAQC-AUTHORITY-001.json",
+        "registries/roles/definitions/ROLE-TOOL-AUTHORITY-001.json"
       ]
     },
     {
@@ -3087,7 +3093,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-PROJECT-BIM-MANAGER-001.json"
       ]
     },
     {
@@ -3298,7 +3305,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-PROJECT-MANAGER-001.json"
       ]
     },
     {
@@ -3321,7 +3329,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-PROJECT-DIRECTOR-001.json"
       ]
     },
     {
@@ -3725,7 +3734,18 @@
       "registries/roles/definitions/ROLE-INFORMATION-MANAGER-001.json",
       "registries/roles/definitions/ROLE-LAND-PRODUCER-SHOWSET-001.json",
       "registries/roles/definitions/ROLE-MAIN-CONTRACTOR-REP-001.json",
-      "registries/roles/definitions/ROLE-MODEL-AUTHOR-001.json"
+      "registries/roles/definitions/ROLE-MODEL-AUTHOR-001.json",
+      "registries/roles/definitions/ROLE-PROJECT-BIM-COORDINATOR-001.json",
+      "registries/roles/definitions/ROLE-PROJECT-BIM-MANAGER-001.json",
+      "registries/roles/definitions/ROLE-PROJECT-DIRECTOR-001.json",
+      "registries/roles/definitions/ROLE-PROJECT-MANAGER-001.json",
+      "registries/roles/definitions/ROLE-QAQC-AUTHORITY-001.json",
+      "registries/roles/definitions/ROLE-TECHNICAL-DIRECTOR-TECH-001.json",
+      "registries/roles/definitions/ROLE-TOOL-AUTHORITY-001.json",
+      "registries/roles/role-resolution-map.json",
+      "registries/semantic-domains/TIVERIT-S8-SEMANTIC-DOMAINS-001.json",
+      "registries/system-routing/TIVERIT-SYSTEM-ROUTING-001.json",
+      "registries/tool-authority/REG-S9-TOOL-AUTHORITY-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
