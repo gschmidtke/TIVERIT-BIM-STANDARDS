@@ -11,7 +11,9 @@
     "BSA": 13,
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
-    "existing_inventory_referenced": 67
+    "existing_inventory_referenced": 67,
+    "additional_text_reference_ids": 11,
+    "any_reference_ids": 68
   },
   "retrieval_batches": {
     "BST": [
@@ -1103,7 +1105,10 @@
         "migration/S8/S8_asset_metadata_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/S8-ASSET-AND-REVIT-NAMING-CLOSURE-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1434,7 +1439,10 @@
         "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/CONFLUENCE-SHEET-STANDARDS-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1603,7 +1611,10 @@
         "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1707,7 +1718,10 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/CONFLUENCE-SHEET-STANDARDS-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1788,7 +1802,10 @@
         "migration/inventory/Revit_QA_preflight_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/CONFLUENCE-SHEET-STANDARDS-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -1854,7 +1871,10 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/CONFLUENCE-SHEET-STANDARDS-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2077,7 +2097,10 @@
         "migration/inventory/Revit_views_templates_graphics_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2218,7 +2241,10 @@
         "migration/S7/S7_source_inventory_round_001.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/CONFLUENCE-SHEET-STANDARDS-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2420,7 +2446,10 @@
         "migration/inventory/Revit_phasing_design_options_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2749,7 +2778,10 @@
         "migration/inventory/Revit_Appendix_E_source_inventory.json"
       ],
       "reconciliation_state": "inventory_referenced_not_verified",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/CONFLUENCE-SHEET-STANDARDS-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2783,7 +2815,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md"
+      ]
     },
     {
       "space_key": "BST",
@@ -2825,5 +2860,21 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy"
     }
-  ]
+  ],
+  "additional_evidence_scope": {
+    "classification": "textual_id_occurrence_only_not_provenance_or_migration",
+    "paths_checked": [
+      "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
+      "curation/CONFLUENCE-SHEET-STANDARDS-001.md",
+      "curation/REVIT-OBJECT-MIGRATION-ROUND-001.md",
+      "curation/REVIT-OBJECT-MIGRATION-ROUND-002.md",
+      "curation/REVIT-OBJECT-MIGRATION-ROUND-003.md",
+      "curation/REVIT-OBJECT-MIGRATION-ROUND-004.md",
+      "curation/REVIT-OBJECT-MIGRATION-ROUND-005.md",
+      "curation/REVIT-OBJECT-MIGRATION-ROUND-006.md",
+      "curation/S7-OBJECT-MIGRATION-ROUND-001.md",
+      "curation/S8-ASSET-AND-REVIT-NAMING-CLOSURE-001.md"
+    ],
+    "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
+  }
 }
