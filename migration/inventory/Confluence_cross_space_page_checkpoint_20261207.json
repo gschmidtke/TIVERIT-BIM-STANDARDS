@@ -908,7 +908,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/Confluence_enrichment_harvest.md"
+        "migration/review/Confluence_enrichment_harvest.md",
+        "constitution/architecture/CONTENT-CLASSIFICATION-DOCTRINE.md"
       ]
     },
     {
@@ -3806,7 +3807,17 @@
       "conformance/executable/revit/ETS-REVIT-WORKSET-001-REVIT.json",
       "conformance/executable/revit/ETS-S6-COORD-003-REVIT.json",
       "conformance/fixtures/S6/FIX-S6-COORD-003-FAIL.json",
-      "conformance/fixtures/S6/FIX-S6-COORD-003-INDETERMINATE.json"
+      "conformance/fixtures/S6/FIX-S6-COORD-003-INDETERMINATE.json",
+      "conformance/fixtures/S6/FIX-S6-COORD-003-PASS.json",
+      "conformance/fixtures/S8/FIX-S8-PARAM-004-FAIL.json",
+      "conformance/fixtures/S8/FIX-S8-PARAM-004-INDETERMINATE.json",
+      "conformance/fixtures/S8/FIX-S8-PARAM-004-PASS.json",
+      "constitution/architecture/CONTENT-CLASSIFICATION-DOCTRINE.md",
+      "constitution/architecture/EXTERNAL-STANDARDS-GOVERNANCE.md",
+      "constitution/architecture/OPERATIONAL-PHASE-INFORMATION-GATE.md",
+      "constitution/architecture/REASONING-STACK-ROUTING.md",
+      "constitution/architecture/RELEASE-VERSION-GOVERNANCE.md",
+      "constitution/architecture/SECURITY-MINDED-INFORMATION-GATE.md"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
