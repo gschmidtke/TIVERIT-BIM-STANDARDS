@@ -92,7 +92,15 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "source_evidence_only",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -101,7 +109,16 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "unresolved_source",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "GOVERNANCE.md",
+          "constitution/architecture/RELEASE-VERSION-GOVERNANCE.md"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -110,7 +127,15 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "source_evidence_only",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -119,7 +144,13 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "intentionally_not_promoted",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": []
+      }
     },
     {
       "space_key": "BSA",
@@ -128,7 +159,13 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "unresolved_source",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": []
+      }
     },
     {
       "space_key": "BSA",
@@ -137,7 +174,13 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "unresolved_source",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": []
+      }
     },
     {
       "space_key": "BSA",
@@ -146,7 +189,13 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "intentionally_not_promoted",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": []
+      }
     },
     {
       "space_key": "BSA",
@@ -155,7 +204,16 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "guides/bep/BEP-INTERVIEW-PROTOCOL.md",
+          "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -164,7 +222,16 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "source_evidence_only",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "GOVERNANCE.md",
+          "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -176,7 +243,17 @@
       "additional_evidence_paths": [
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
       ],
-      "reference_state": "page_id_occurrence_found_semantics_unverified"
+      "reference_state": "page_id_occurrence_found_semantics_unverified",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "registries/roles/REG-ROLE-001.json",
+          "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+          "registries/system-routing/TIVERIT-SYSTEM-ROUTING-001.json"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -185,7 +262,16 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "source_evidence_only",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "GOVERNANCE.md",
+          "guides/bep/BEP-ASSEMBLY-MAP.md"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -194,7 +280,17 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+          "guides/bep/BEP-INTERVIEW-PROTOCOL.md",
+          "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json"
+        ]
+      }
     },
     {
       "space_key": "BSA",
@@ -203,7 +299,16 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+        "proposed_disposition": "source_evidence_only",
+        "review_state": "curator_candidate_pending_independent_review",
+        "current_main_candidate_paths": [
+          "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
+          "constitution/architecture/EXTERNAL-STANDARDS-GOVERNANCE.md"
+        ]
+      }
     },
     {
       "space_key": "BST",
@@ -4250,5 +4355,15 @@
       "Source IDs missing from current text may still be conceptually consolidated, deliberately excluded or present without traceable identifier"
     ],
     "next": "G2 source meaning and successor/lineage reconciliation with page-level dispositions, prioritize BSA, S7/S8, BEP and IDs with no direct references"
+  },
+  "g2_progress": {
+    "reviewed_candidate_rows": 13,
+    "spaces": [
+      "BSA"
+    ],
+    "review_record": "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
+    "owner_approval": false,
+    "independent_review": false,
+    "meaning_completion": false
   }
 }
