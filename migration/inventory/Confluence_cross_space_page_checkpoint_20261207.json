@@ -2120,7 +2120,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-LAND-PRODUCER-SHOWSET-001.json"
       ]
     },
     {
@@ -2275,7 +2276,9 @@
         "registries/roles/REG-ROLE-001.json",
         "registries/roles/definitions/ROLE-CDE-MANAGER-001.json",
         "registries/roles/definitions/ROLE-CLIENT-REP-001.json",
-        "registries/roles/definitions/ROLE-DESIGN-LEAD-001.json"
+        "registries/roles/definitions/ROLE-DESIGN-LEAD-001.json",
+        "registries/roles/definitions/ROLE-INFORMATION-MANAGER-001.json",
+        "registries/roles/definitions/ROLE-MAIN-CONTRACTOR-REP-001.json"
       ]
     },
     {
@@ -2297,7 +2300,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-CONTROLS-001.json"
       ]
     },
     {
@@ -2432,7 +2436,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-LIGHTING-001.json"
       ]
     },
     {
@@ -2704,7 +2709,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-VIDEO-001.json"
       ]
     },
     {
@@ -2943,7 +2949,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-SFX-001.json"
       ]
     },
     {
@@ -2954,7 +2961,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-ELECTRICAL-001.json"
       ]
     },
     {
@@ -3239,7 +3247,9 @@
       "additional_evidence_paths": [
         "migration/review/Shared_Parameters_role_crosscheck.json",
         "registries/naming/TIVERIT-S4-IDENTITY-DIMENSIONS-001.json",
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-001.json",
+        "registries/roles/definitions/ROLE-MODEL-AUTHOR-001.json"
       ]
     },
     {
@@ -3268,7 +3278,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-AUDIO-001.json"
       ]
     },
     {
@@ -3321,7 +3332,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-SHOWSET-001.json"
       ]
     },
     {
@@ -3332,7 +3344,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "registries/roles/REG-ROLE-001.json"
+        "registries/roles/REG-ROLE-001.json",
+        "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-MECHANICAL-001.json"
       ]
     },
     {
@@ -3699,7 +3712,20 @@
       "registries/roles/definitions/ROLE-BIM-STANDARDS-MGR-001.json",
       "registries/roles/definitions/ROLE-CDE-MANAGER-001.json",
       "registries/roles/definitions/ROLE-CLIENT-REP-001.json",
-      "registries/roles/definitions/ROLE-DESIGN-LEAD-001.json"
+      "registries/roles/definitions/ROLE-DESIGN-LEAD-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-AUDIO-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-CONTROLS-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-ELECTRICAL-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-LIGHTING-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-MECHANICAL-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-SFX-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-SHOWSET-001.json",
+      "registries/roles/definitions/ROLE-DISCIPLINE-LEAD-VIDEO-001.json",
+      "registries/roles/definitions/ROLE-INFORMATION-MANAGER-001.json",
+      "registries/roles/definitions/ROLE-LAND-PRODUCER-SHOWSET-001.json",
+      "registries/roles/definitions/ROLE-MAIN-CONTRACTOR-REP-001.json",
+      "registries/roles/definitions/ROLE-MODEL-AUTHOR-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
