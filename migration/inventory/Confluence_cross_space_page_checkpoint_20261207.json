@@ -12,8 +12,8 @@
     "ZEN": 4,
     "not_yet_cross_referenced": 256,
     "existing_inventory_referenced": 67,
-    "additional_text_reference_ids": 126,
-    "any_reference_ids": 133
+    "additional_text_reference_ids": 128,
+    "any_reference_ids": 135
   },
   "retrieval_batches": {
     "BST": [
@@ -1063,7 +1063,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json"
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-COORDINATION-EP001.json",
+        "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json"
       ]
     },
     {
@@ -1386,7 +1387,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
-        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACCEPTANCE-STATUS-LINK-EP001.json"
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACCEPTANCE-STATUS-LINK-EP001.json",
+        "registries/cde/TIVERIT-S3-CDE-STATES-001.json"
       ]
     },
     {
@@ -1401,7 +1403,9 @@
       "additional_evidence_paths": [
         "migration/review/S8_classification_object_reconciliation.md",
         "migration/review/S8_shared_parameters_crosscheck.json",
-        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json"
+        "standards/S8-information-structure/TIVERIT-BIM-STD-S8-INFO-STRUCTURE-PARAMS-CLASSIFICATION-EP001.json",
+        "registries/classification/TIVERIT-S8-CLASSIFICATION-MAPPING-FIELDS-001.json",
+        "registries/classification/TIVERIT-S8-CLASSIFICATION-SYSTEM-FIELDS-001.json"
       ]
     },
     {
@@ -1961,7 +1965,8 @@
       "additional_evidence_paths": [
         "migration/curation/NAVISWORKS-MIGRATION-CLOSURE-002.md",
         "migration/review/Navisworks_object_reconciliation.md",
-        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-NAVISWORKS-COORDINATION-001.json",
+        "registries/coordination/TIVERIT-S5-NAVISWORKS-CLASH-MATRIX-FIELDS-001.json"
       ]
     },
     {
@@ -2143,7 +2148,10 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/cde/TIVERIT-S3-FOLDER-ARCHITECTURE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2221,7 +2229,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "migration/review/S7_migration_review.md"
+        "migration/review/S7_migration_review.md",
+        "registries/cde/TIVERIT-S3-PLATFORM-PERMISSIONS-001.json"
       ]
     },
     {
@@ -2349,7 +2358,9 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
-        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-RECORDS-001.json"
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-RECORDS-001.json",
+        "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
+        "registries/cde/TIVERIT-S3-RECORDS-RETENTION-001.json"
       ]
     },
     {
@@ -2400,7 +2411,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
+        "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json"
       ]
     },
     {
@@ -2521,7 +2533,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
+        "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json"
       ]
     },
     {
@@ -2819,7 +2832,11 @@
       "source_revision": "NOT_VERIFIED",
       "current_main_inventory_paths": [],
       "reconciliation_state": "not_yet_reconciled",
-      "source_use": "reference_only_no_raw_copy"
+      "source_use": "reference_only_no_raw_copy",
+      "additional_evidence_paths": [
+        "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
+        "registries/cde/TIVERIT-S3-FOLDER-ARCHITECTURE-001.json"
+      ]
     },
     {
       "space_key": "BST",
@@ -2904,7 +2921,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
+        "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json"
       ]
     },
     {
@@ -2983,7 +3001,8 @@
       "reconciliation_state": "not_yet_reconciled",
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
-        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
+        "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json"
       ]
     },
     {
@@ -3021,7 +3040,8 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "migration/review/S7_S2_S8_crosscheck.json",
-        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-EXCHANGE-001.json"
+        "standards/S5-coordination/TIVERIT-BIM-STD-S5-ACC-EXCHANGE-001.json",
+        "registries/cde/TIVERIT-S3-CDE-STATES-001.json"
       ]
     },
     {
@@ -3074,7 +3094,8 @@
         "migration/review/Revit_configuration_asset_resolution.json",
         "migration/review/Revit_workflow_instruction_resolution_map.json",
         "instructions/revit/TIVERIT-BIM-INS-REVIT-NAVIS-EXPORT-001.json",
-        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json"
+        "workflows/S5/TIVERIT-BIM-WF-S5-ACC-GATED-COORDINATION-001.json",
+        "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json"
       ]
     },
     {
@@ -3343,7 +3364,9 @@
       "source_use": "reference_only_no_raw_copy",
       "additional_evidence_paths": [
         "curation/BEP-ENGINE-RECONCILIATION-ROUND-001.md",
-        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json"
+        "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
+        "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json",
+        "registries/bep/TIVERIT-BEP-SOFTWARE-ENVIRONMENT-FIELDS-001.json"
       ]
     },
     {
@@ -3505,7 +3528,18 @@
       "workflows/W6/TIVERIT-BIM-WF-W6.3-INVENTOR-REVIT-EXPORT-001.json",
       "workflows/W7/TIVERIT-BIM-WF-W7-2-QAQC-VALIDATION-001.json",
       "workflows/W8/TIVERIT-BIM-WF-W8-1-IFC-EXCHANGE-EXPORT-001.json",
-      "workflows/W8/TIVERIT-BIM-WF-W8-2-PROJECT-CLOSEOUT-001.json"
+      "workflows/W8/TIVERIT-BIM-WF-W8-2-PROJECT-CLOSEOUT-001.json",
+      "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json",
+      "registries/bep/TIVERIT-BEP-SOFTWARE-ENVIRONMENT-FIELDS-001.json",
+      "registries/cde/TIVERIT-S3-CDE-STATES-001.json",
+      "registries/cde/TIVERIT-S3-FOLDER-ARCHITECTURE-001.json",
+      "registries/cde/TIVERIT-S3-PLATFORM-PERMISSIONS-001.json",
+      "registries/cde/TIVERIT-S3-RECORDS-RETENTION-001.json",
+      "registries/classification/TIVERIT-S8-CLASSIFICATION-MAPPING-FIELDS-001.json",
+      "registries/classification/TIVERIT-S8-CLASSIFICATION-SYSTEM-FIELDS-001.json",
+      "registries/coordination/TIVERIT-S5-CLASH-RULE-TYPES-001.json",
+      "registries/coordination/TIVERIT-S5-ISSUE-LIFECYCLE-001.json",
+      "registries/coordination/TIVERIT-S5-NAVISWORKS-CLASH-MATRIX-FIELDS-001.json"
     ],
     "method": "matched exact 6-9 digit Confluence page ID token against frozen 323-page set in read-only current-main content"
   }
