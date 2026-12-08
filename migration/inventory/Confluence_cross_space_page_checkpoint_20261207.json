@@ -100,6 +100,14 @@
         "current_main_candidate_paths": [
           "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
         ]
+      },
+      "g2_lineage": {
+        "relation": "historical_provenance_register",
+        "bst_source_ids": [
+          "13631492"
+        ],
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proof_level": "explicit_link_reference"
       }
     },
     {
@@ -135,6 +143,14 @@
         "current_main_candidate_paths": [
           "migration/MIGRATION-RECONCILIATION-REGISTER-001.json"
         ]
+      },
+      "g2_lineage": {
+        "relation": "historical_preview_inventory",
+        "bst_source_ids": [
+          "13631492"
+        ],
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proof_level": "explicit_link_reference"
       }
     },
     {
@@ -253,6 +269,14 @@
           "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
           "registries/system-routing/TIVERIT-SYSTEM-ROUTING-001.json"
         ]
+      },
+      "g2_lineage": {
+        "relation": "thematic_platform_derivative_potential",
+        "bst_source_ids": [
+          "13631492"
+        ],
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proof_level": "hypothesis"
       }
     },
     {
@@ -290,6 +314,17 @@
           "guides/bep/BEP-INTERVIEW-PROTOCOL.md",
           "registries/bep/TIVERIT-BEP-INTERVIEW-MODULE-CATALOG-001.json"
         ]
+      },
+      "g2_lineage": {
+        "relation": "explicit_source_references",
+        "bst_source_ids": [
+          "5832715",
+          "6815745",
+          "6357009",
+          "6553603"
+        ],
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proof_level": "explicit_link_reference"
       }
     },
     {
@@ -2019,7 +2054,14 @@
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ],
-      "reference_state": "page_id_occurrence_found_semantics_unverified"
+      "reference_state": "page_id_occurrence_found_semantics_unverified",
+      "g2_candidate": {
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [],
+        "source_lineage_note": "BEP single-question kernel"
+      }
     },
     {
       "space_key": "BST",
@@ -2332,7 +2374,14 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [],
+        "source_lineage_note": "BEP output transforms"
+      }
     },
     {
       "space_key": "BST",
@@ -2576,7 +2625,14 @@
         "workflows/BEP/TIVERIT-BIM-WF-BEP-INTERVIEW-ASSEMBLY-001.json",
         "guides/bep/BEP-INTERVIEW-PROTOCOL.md"
       ],
-      "reference_state": "page_id_occurrence_found_semantics_unverified"
+      "reference_state": "page_id_occurrence_found_semantics_unverified",
+      "g2_candidate": {
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proposed_disposition": "merged_into_other_object",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [],
+        "source_lineage_note": "BEP automation readme"
+      }
     },
     {
       "space_key": "BST",
@@ -2741,7 +2797,14 @@
       "current_main_inventory_paths": [],
       "reconciliation_state": "G1_reference_scanned_G2_semantics_unverified",
       "source_use": "reference_only_no_raw_copy",
-      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json"
+      "reference_state": "no_page_id_occurrence_in_scanned_main_md_json",
+      "g2_candidate": {
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [],
+        "source_lineage_note": "BEP delivery core"
+      }
     },
     {
       "space_key": "BST",
@@ -3987,7 +4050,14 @@
       "additional_evidence_paths": [
         "migration/review/Confluence_enrichment_harvest.md"
       ],
-      "reference_state": "page_id_occurrence_found_semantics_unverified"
+      "reference_state": "page_id_occurrence_found_semantics_unverified",
+      "g2_candidate": {
+        "review_record": "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json",
+        "proposed_disposition": "partially_migrated",
+        "review_state": "candidate_no_independent_acceptance",
+        "current_main_candidate_paths": [],
+        "source_lineage_note": "Company-agnostic platform architecture"
+      }
     },
     {
       "space_key": "BST",
@@ -4388,15 +4458,16 @@
     "next": "G2 source meaning and successor/lineage reconciliation with page-level dispositions, prioritize BSA, S7/S8, BEP and IDs with no direct references"
   },
   "g2_progress": {
-    "reviewed_candidate_rows": 16,
+    "reviewed_candidate_rows": 21,
     "space_breakdown": {
       "BSA": 13,
-      "BST": 3,
+      "BST": 8,
       "ZEN": 0
     },
     "review_records": [
       "migration/review/BSA-G2-SEMANTIC-RECONCILIATION-ROUND-001.json",
-      "migration/review/BST-G2-HIGH-PRIORITY-ROUND-001.json"
+      "migration/review/BST-G2-HIGH-PRIORITY-ROUND-001.json",
+      "migration/review/G2-BSA-BST-LINEAGE-ROUND-002.json"
     ],
     "owner_approval": false,
     "independent_review": false,
