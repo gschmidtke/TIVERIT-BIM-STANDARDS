@@ -9,6 +9,14 @@ Existing authoritative tracking home: `migration/MIGRATION-RECONCILIATION-REGIST
 Source of authority: Confluence remains authoritative until separately governed, Owner-approved cutover. GitHub `migration_candidate` is NOT a deployed client policy. Publication/tag and cutover are distinct.
 Scope exclusions: no unrestricted copying of protected ISO text, employer/client private data, or attachments to a public repository; no client project approval, ISO certification, ZEN release or forced merge.
 
+## Updated execution control — 2026-12-08
+
+The **current operational roadmap** and mandatory future-work check are in [G2-TO-CUTOVER-EXECUTION-BASELINE-2026-12-08.md](G2-TO-CUTOVER-EXECUTION-BASELINE-2026-12-08.md). It supersedes earlier *priority and counting assumptions* below, but not the seven original G0–G6 gates. The original [323-page source crosswalk](inventory/Confluence_cross_space_page_checkpoint_20261207.json) now has an `execution_tracking` record for **every page**, rather than only previously assessed pages. Both remain candidate PR #53 material until reviewed and merged.
+
+Checkpoint: 323 current accessible pages inventoried; 155 direct page-ID references; 21 G2 provisional meaning assessments; **302 pending first assessment**, **0 independently accepted final dispositions**. Candidate queue: 21 P0 follow-up, 67 P1 priority, 81 P2 referenced, 150 P2 discovery, 4 P2 ZEN scope. The priority grouping is triage-only and source-revision/semantic review may reclassify it. Do not turn these numbers into migration completion percentages or assume all 323 pages have unique meaning.
+
+Every future Standards or BEP/bridge modification must use the updated document's **fresh-main → source/lineage → reuse/PR overlap → authority/privacy → impacted inventory rows → tests/review → accepted disposition** check before claiming work is new, complete, authorized or deployed. Source deltas remain separate from frozen baseline; merge/release/cutover and independent review stay gated.
+
 ## Success contract and reporting metrics
 **End state:** All in-scope *unique source meanings* have a reviewed target mapping or defensible explicit non-migration disposition. Every inventoried Confluence page is accounted for, semantic changes are evidenced, machine-readable objects validate, and the proper authority accepts release/cutover separately. The process must be repeatable against source changes.
 **Coverage denominator:** freeze a dated export of all source **page IDs** accessible in BST with title, URL, status, current revision/time, parent/space, restrictions/attachments markers and source hash when lawful; discover pages via cursor pagination and reconcile against count 306. Record page moves, duplicate pages, deletions and revisions without silently changing the baseline. Confluence attachments/raw templates and externally linked sources form a **separate dependency inventory**, not artificially counted as migrated pages.
